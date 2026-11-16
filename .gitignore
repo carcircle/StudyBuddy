@@ -1,0 +1,22 @@
+# 비밀값
+.env
+
+# 가상환경·캐시
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# 사용자 데이터: 업로드한 PDF 원본, 임베딩 DB, 대화 기록, 퀴즈 기록
+data/
+
+# 실행 로그 (로컬 경로 포함)
+*.log
+
+# 제출·발표용 파일 (소스와 무관)
+*.pptx
+*.hwp
+발표자료/
+발표_스크린샷/
+Claude outputs/
+_to_delete/

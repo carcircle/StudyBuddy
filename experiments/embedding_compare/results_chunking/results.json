@@ -1,0 +1,8387 @@
+{
+ "500/60": {
+  "hybrid": {
+   "n": 118,
+   "hit@1": 102,
+   "hit@4": 116,
+   "mrr": 0.919,
+   "covered@4": 115,
+   "avg_chars": 1672
+  },
+  "vector": {
+   "n": 118,
+   "hit@1": 106,
+   "hit@4": 117,
+   "mrr": 0.943,
+   "covered@4": 115,
+   "avg_chars": 1680
+  },
+  "chunks": {
+   "sqld": 76,
+   "adsp": 89,
+   "bigdata": 128
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "ERD 작성 순서가 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1634
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1725
+    }
+   },
+   {
+    "type": "E",
+    "q": "RANK와 DENSE_RANK는 동점일 때 순위가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1513
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1750
+    }
+   },
+   {
+    "type": "E",
+    "q": "TRUNCATE는 ROLLBACK이 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": false,
+     "chars": 1427
+    },
+    "vector": {
+     "first": 1,
+     "covered": false,
+     "chars": 1583
+    }
+   },
+   {
+    "type": "E",
+    "q": "WITH GRANT OPTION이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1682
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1682
+    }
+   },
+   {
+    "type": "E",
+    "q": "UNION과 UNION ALL은 뭐가 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1608
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1673
+    }
+   },
+   {
+    "type": "E",
+    "q": "NTILE은 어떤 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1365
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1542
+    }
+   },
+   {
+    "type": "E",
+    "q": "REGEXP_SUBSTR는 뭘 하는 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1389
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1920
+    }
+   },
+   {
+    "type": "E",
+    "q": "ROLLUP이랑 CUBE는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1811
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1808
+    }
+   },
+   {
+    "type": "P",
+    "q": "빈 값이 들어 있는 행을 정렬하면 맨 위로 가, 맨 아래로 가?",
+    "hybrid": {
+     "first": 4,
+     "covered": true,
+     "chars": 1844
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1780
+    }
+   },
+   {
+    "type": "P",
+    "q": "SELECT에서 지은 별명을 정렬 구문에서는 쓸 수 있는 건 왜야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1655
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1839
+    }
+   },
+   {
+    "type": "P",
+    "q": "조건절에서는 왜 SELECT에서 붙인 별명을 못 써?",
+    "hybrid": {
+     "first": 5,
+     "covered": false,
+     "chars": 1614
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1575
+    }
+   },
+   {
+    "type": "P",
+    "q": "그룹으로 묶은 결과에 조건을 걸려면 어떤 절을 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1816
+    },
+    "vector": {
+     "first": 1,
+     "covered": false,
+     "chars": 1727
+    }
+   },
+   {
+    "type": "P",
+    "q": "테이블 하나가 자기 자신과 연결되는 조인은 뭐라고 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1568
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1597
+    }
+   },
+   {
+    "type": "P",
+    "q": "상위 5건만 가져오는 쿼리는 DB마다 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1744
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1744
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름이 같은 컬럼끼리 알아서 연결해 주는 조인은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1686
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1769
+    }
+   },
+   {
+    "type": "P",
+    "q": "값이 비어 있으면 다른 값으로 바꿔 주는 함수는?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1645
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1760
+    }
+   },
+   {
+    "type": "P",
+    "q": "롤백할 중간 지점을 미리 표시해 두는 명령은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1662
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1521
+    }
+   },
+   {
+    "type": "P",
+    "q": "자식 테이블이 부모의 키를 자기 기본키로 쓰는 관계는 뭐라고 불러?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1637
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1677
+    }
+   },
+   {
+    "type": "P",
+    "q": "같은 직원의 바로 이전 행 매출을 가져오고 싶으면 어떤 함수를 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1582
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1593
+    }
+   },
+   {
+    "type": "P",
+    "q": "처음부터 현재 행까지 누적 합계를 구하려면 범위를 어떻게 적어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1593
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1735
+    }
+   },
+   {
+    "type": "C",
+    "q": "정규화를 하면 왜 조인 성능이 떨어질 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1809
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1805
+    }
+   },
+   {
+    "type": "C",
+    "q": "삽입·삭제·갱신 이상현상은 각각 어떤 문제야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1853
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1787
+    }
+   },
+   {
+    "type": "C",
+    "q": "트랜잭션 격리 수준이 높아지면 어떤 장단점이 생겨?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1676
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1676
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 자동 커밋 기본값이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1603
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1542
+    }
+   },
+   {
+    "type": "C",
+    "q": "DDL, DML, DCL, TCL에는 각각 어떤 명령이 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1549
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1584
+    }
+   },
+   {
+    "type": "C",
+    "q": "SELECT 문은 실제로 어떤 순서로 실행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1848
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1753
+    }
+   },
+   {
+    "type": "C",
+    "q": "계층형 질의에서 부모 방향으로 거슬러 올라가려면 PRIOR를 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1572
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1572
+    }
+   },
+   {
+    "type": "C",
+    "q": "LAST_VALUE가 마지막 값이 아니라 현재 행 값만 주는 이유는 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1683
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1712
+    }
+   },
+   {
+    "type": "C",
+    "q": "집계함수는 NULL을 어떻게 다루고, COUNT(*)는 어때?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1658
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1658
+    }
+   },
+   {
+    "type": "C",
+    "q": "후보키와 기본키는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1836
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1836
+    }
+   },
+   {
+    "type": "C",
+    "q": "M:N 관계는 테이블로 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1653
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1546
+    }
+   },
+   {
+    "type": "C",
+    "q": "논리적 독립성과 물리적 독립성은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1732
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1732
+    }
+   },
+   {
+    "type": "C",
+    "q": "인위적으로 만든 식별자를 쓰면 어떤 장단점이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1810
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1810
+    }
+   },
+   {
+    "type": "C",
+    "q": "GROUP BY 전에 WHERE로 먼저 거르면 왜 유리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1919
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1937
+    }
+   },
+   {
+    "type": "C",
+    "q": "LIKE에서 %나 _ 문자 자체를 찾으려면 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1704
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1704
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 현재 날짜 함수 이름이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1338
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1554
+    }
+   },
+   {
+    "type": "C",
+    "q": "서브쿼리는 돌려주는 값의 모양에 따라 어떤 종류로 나뉘어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1829
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1829
+    }
+   },
+   {
+    "type": "C",
+    "q": "두 SELECT 결과를 집합 연산자로 합치려면 어떤 조건이 맞아야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1906
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1835
+    }
+   },
+   {
+    "type": "E",
+    "q": "DIKW 피라미드에서 각 단계는 무엇이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1255
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1204
+    }
+   },
+   {
+    "type": "E",
+    "q": "빅데이터의 3V는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1697
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1697
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 3법은 어떤 법들이야?",
+    "hybrid": {
+     "first": 23,
+     "covered": false,
+     "chars": 1617
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1251
+    }
+   },
+   {
+    "type": "E",
+    "q": "Crisp-DM 분석 방법론의 단계는 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1454
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1454
+    }
+   },
+   {
+    "type": "E",
+    "q": "K-means 군집화는 어떤 과정으로 진행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1647
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1667
+    }
+   },
+   {
+    "type": "E",
+    "q": "VIF가 몇 이상이면 다중공선성이 있다고 봐?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1806
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1806
+    }
+   },
+   {
+    "type": "E",
+    "q": "연관분석에서 지지도, 신뢰도, 향상도는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1459
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1459
+    }
+   },
+   {
+    "type": "E",
+    "q": "홀드아웃과 K-fold 교차검증은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1824
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1978
+    }
+   },
+   {
+    "type": "P",
+    "q": "데이터를 처음 훑어볼 때 강조하는 네 가지 관점이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1547
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1547
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름은 가리고 나이는 구간으로 바꾸는 식의 개인정보 처리 방법에는 뭐가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1208
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1403
+    }
+   },
+   {
+    "type": "P",
+    "q": "비어 있는 값을 비슷한 성향의 다른 응답으로 채우는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1737
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1737
+    }
+   },
+   {
+    "type": "P",
+    "q": "모집단을 층으로 나눈 뒤 같은 비율로 뽑는 방식은 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1681
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1450
+    }
+   },
+   {
+    "type": "P",
+    "q": "표본이 서른 개도 안 될 때 평균을 검정하려면 어떤 분포를 써?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1608
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 1608
+    }
+   },
+   {
+    "type": "P",
+    "q": "서로 다른 두 집단의 평균을 비교하는 t검정은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1733
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1733
+    }
+   },
+   {
+    "type": "P",
+    "q": "검정 결과의 유의확률이 기준치보다 작으면 가설을 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1733
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1733
+    }
+   },
+   {
+    "type": "P",
+    "q": "독립변수들끼리 너무 비슷할 때 생기는 문제와 해결법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1780
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1476
+    }
+   },
+   {
+    "type": "P",
+    "q": "변수를 하나씩 빼 가면서 최적의 회귀식을 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1913
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1941
+    }
+   },
+   {
+    "type": "P",
+    "q": "시계열에서 평균을 일정하게 맞추려고 이전 값을 빼는 건 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1476
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1546
+    }
+   },
+   {
+    "type": "P",
+    "q": "복원추출한 여러 데이터셋으로 모델을 따로 학습시킨 뒤 투표로 합치는 앙상블은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1726
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1726
+    }
+   },
+   {
+    "type": "P",
+    "q": "층이 깊어지면 학습이 안 되는 현상은 뭐고 어떤 함수로 해결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1771
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1771
+    }
+   },
+   {
+    "type": "P",
+    "q": "정밀도와 재현율을 하나로 합친 지표는 어떻게 계산해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1347
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1347
+    }
+   },
+   {
+    "type": "P",
+    "q": "군집 사이 거리를 가장 가까운 두 점으로 재는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1710
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1710
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 레이크는 뭐가 달라?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 1401
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1401
+    }
+   },
+   {
+    "type": "C",
+    "q": "빅데이터 시대에 분석 방식이 예전과 어떻게 달라졌어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1722
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1795
+    }
+   },
+   {
+    "type": "C",
+    "q": "개인정보, 가명정보, 익명정보는 어떻게 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1249
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1249
+    }
+   },
+   {
+    "type": "C",
+    "q": "하향식 접근과 상향식 접근은 언제 쓰고 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1760
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1678
+    }
+   },
+   {
+    "type": "C",
+    "q": "폭포수 모델과 나선형 모델은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1679
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1442
+    }
+   },
+   {
+    "type": "C",
+    "q": "IT 프로젝트와 데이터 분석 프로젝트의 우선순위는 각각 어떤 기준으로 정해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1586
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1638
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 조직 구조는 어떤 유형이 있고 각각 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1451
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1457
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 수준 진단 결과는 어떤 유형으로 나뉘고 각각 특징이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1452
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1387
+    }
+   },
+   {
+    "type": "C",
+    "q": "공분산이 0이면 두 변수가 독립이라고 할 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1769
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1918
+    }
+   },
+   {
+    "type": "C",
+    "q": "집락 추출과 층화 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1359
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1359
+    }
+   },
+   {
+    "type": "C",
+    "q": "피어슨 상관분석과 스피어만 상관분석은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1845
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1845
+    }
+   },
+   {
+    "type": "C",
+    "q": "릿지 회귀와 라쏘 회귀는 규제 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1752
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1752
+    }
+   },
+   {
+    "type": "C",
+    "q": "AR 모형과 MA 모형은 어떤 함수를 보고 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1572
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1495
+    }
+   },
+   {
+    "type": "C",
+    "q": "의사결정나무에서 알고리즘별로 노드를 나누는 기준은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1732
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1851
+    }
+   },
+   {
+    "type": "C",
+    "q": "부스팅은 배깅과 달리 왜 병렬처리가 안 돼?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1585
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1726
+    }
+   },
+   {
+    "type": "C",
+    "q": "단층 퍼셉트론은 어떤 한계가 있어서 다층 퍼셉트론이 나왔어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1538
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1804
+    }
+   },
+   {
+    "type": "C",
+    "q": "K-means와 DBSCAN은 군집 수를 정하는 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1756
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1647
+    }
+   },
+   {
+    "type": "C",
+    "q": "AIC와 BIC는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1746
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1766
+    }
+   },
+   {
+    "type": "E",
+    "q": "k-익명성은 어떤 공격으로부터 보호해 줘?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1664
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1800
+    }
+   },
+   {
+    "type": "E",
+    "q": "과대표집 방법으로는 어떤 것들이 있어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1835
+    },
+    "vector": {
+     "first": 7,
+     "covered": false,
+     "chars": 1640
+    }
+   },
+   {
+    "type": "E",
+    "q": "HDFS는 어떤 노드들로 구성돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1854
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1911
+    }
+   },
+   {
+    "type": "E",
+    "q": "Adam 옵티마이저는 무엇을 결합한 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1685
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1928
+    }
+   },
+   {
+    "type": "E",
+    "q": "결측값의 MCAR, MAR, MNAR는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1700
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1700
+    }
+   },
+   {
+    "type": "E",
+    "q": "BERT와 GPT는 구조가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1686
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1710
+    }
+   },
+   {
+    "type": "E",
+    "q": "하이퍼파라미터 튜닝에서 Grid Search와 Random Search는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1825
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1921
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 품질 기준 일곱 가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1957
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1881
+    }
+   },
+   {
+    "type": "P",
+    "q": "개인정보에 노이즈를 섞어서 개인을 침해하지 않고 패턴만 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1664
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1664
+    }
+   },
+   {
+    "type": "P",
+    "q": "민감한 정보의 종류가 충분히 다양해야 한다는 프라이버시 보호 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1664
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1664
+    }
+   },
+   {
+    "type": "P",
+    "q": "서버에 저장장치를 물리적으로 직접 연결하는 방식은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1647
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1647
+    }
+   },
+   {
+    "type": "P",
+    "q": "구조가 가장 단순하고 속도가 빠른 NoSQL 유형은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1915
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1896
+    }
+   },
+   {
+    "type": "P",
+    "q": "차원이 높아질수록 알고리즘 성능이 나빠지는 현상은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1511
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1487
+    }
+   },
+   {
+    "type": "P",
+    "q": "범주마다 컬럼을 하나씩 만들고 해당하는 곳만 1로 표시하는 인코딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1876
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1536
+    }
+   },
+   {
+    "type": "P",
+    "q": "많은 쪽 데이터를 일부만 골라 클래스 비율을 맞추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1891
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1641
+    }
+   },
+   {
+    "type": "P",
+    "q": "문장을 의미 있는 단위로 쪼개는 전처리는 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1797
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1452
+    }
+   },
+   {
+    "type": "P",
+    "q": "단어에서 접사를 잘라 기본 형태를 찾는 작업은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1728
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1728
+    }
+   },
+   {
+    "type": "P",
+    "q": "신경망에서 일부 노드를 꺼 두고 학습해서 과적합을 막는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1639
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1855
+    }
+   },
+   {
+    "type": "P",
+    "q": "RNN에서 과거 정보가 뒤로 전달되지 않는 문제와 그 해결 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1645
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1727
+    }
+   },
+   {
+    "type": "P",
+    "q": "가운데 단어를 보고 주변 단어를 맞히도록 학습하는 임베딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1578
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1578
+    }
+   },
+   {
+    "type": "P",
+    "q": "경사하강법에서 학습률이 너무 크면 어떤 문제가 생겨?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 1855
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 1928
+    }
+   },
+   {
+    "type": "P",
+    "q": "검증 오차가 오르기 시작하면 학습을 멈추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1909
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1924
+    }
+   },
+   {
+    "type": "C",
+    "q": "하둡은 어떤 구성 요소로 이루어져 있어?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 1875
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1875
+    }
+   },
+   {
+    "type": "C",
+    "q": "GFS와 HDFS는 어떤 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1850
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1854
+    }
+   },
+   {
+    "type": "C",
+    "q": "관계형 DB와 NoSQL DB는 무엇이 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1951
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1951
+    }
+   },
+   {
+    "type": "C",
+    "q": "NAS와 SAN은 서버와 저장소를 어떻게 연결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1642
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1642
+    }
+   },
+   {
+    "type": "C",
+    "q": "병렬 DBMS와 분산 DBMS는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1910
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1783
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 마트는 무슨 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1957
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1700
+    }
+   },
+   {
+    "type": "C",
+    "q": "변수 선택의 필터, 래퍼, 임베디드 방법은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1500
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1493
+    }
+   },
+   {
+    "type": "C",
+    "q": "PCA와 t-SNE, UMAP은 차원 축소 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1609
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1890
+    }
+   },
+   {
+    "type": "C",
+    "q": "표준화와 정규화(Min-Max)는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1194
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1143
+    }
+   },
+   {
+    "type": "C",
+    "q": "레이블 인코딩에는 어떤 문제가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1905
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1882
+    }
+   },
+   {
+    "type": "C",
+    "q": "CNN은 어떤 층들로 구성되고 각 층은 무슨 역할을 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1500
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1807
+    }
+   },
+   {
+    "type": "C",
+    "q": "오토인코더는 어디에 활용돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1558
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1632
+    }
+   },
+   {
+    "type": "C",
+    "q": "Seq2Seq의 단점을 트랜스포머는 어떻게 개선했어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1774
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1710
+    }
+   },
+   {
+    "type": "C",
+    "q": "BOW, TF-IDF, LSA는 단어를 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1586
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1586
+    }
+   },
+   {
+    "type": "C",
+    "q": "과대적합을 막는 방법을 관점별로 정리하면?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1677
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1606
+    }
+   },
+   {
+    "type": "C",
+    "q": "인포그래픽은 일반적인 분석 시각화와 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1719
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1757
+    }
+   },
+   {
+    "type": "C",
+    "q": "공간 시각화에는 어떤 차트들이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1724
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1724
+    }
+   },
+   {
+    "type": "C",
+    "q": "층화 추출과 집락 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1771
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1661
+    }
+   }
+  ]
+ },
+ "800/100": {
+  "hybrid": {
+   "n": 118,
+   "hit@1": 107,
+   "hit@4": 117,
+   "mrr": 0.942,
+   "covered@4": 117,
+   "avg_chars": 2704
+  },
+  "vector": {
+   "n": 118,
+   "hit@1": 107,
+   "hit@4": 116,
+   "mrr": 0.943,
+   "covered@4": 115,
+   "avg_chars": 2714
+  },
+  "chunks": {
+   "sqld": 46,
+   "adsp": 52,
+   "bigdata": 82
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "ERD 작성 순서가 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2978
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2834
+    }
+   },
+   {
+    "type": "E",
+    "q": "RANK와 DENSE_RANK는 동점일 때 순위가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2722
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2834
+    }
+   },
+   {
+    "type": "E",
+    "q": "TRUNCATE는 ROLLBACK이 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2480
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2769
+    }
+   },
+   {
+    "type": "E",
+    "q": "WITH GRANT OPTION이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2968
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2986
+    }
+   },
+   {
+    "type": "E",
+    "q": "UNION과 UNION ALL은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2907
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3054
+    }
+   },
+   {
+    "type": "E",
+    "q": "NTILE은 어떤 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2722
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2722
+    }
+   },
+   {
+    "type": "E",
+    "q": "REGEXP_SUBSTR는 뭘 하는 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2763
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2615
+    }
+   },
+   {
+    "type": "E",
+    "q": "ROLLUP이랑 CUBE는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2602
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2897
+    }
+   },
+   {
+    "type": "P",
+    "q": "빈 값이 들어 있는 행을 정렬하면 맨 위로 가, 맨 아래로 가?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 3088
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 3088
+    }
+   },
+   {
+    "type": "P",
+    "q": "SELECT에서 지은 별명을 정렬 구문에서는 쓸 수 있는 건 왜야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2815
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2815
+    }
+   },
+   {
+    "type": "P",
+    "q": "조건절에서는 왜 SELECT에서 붙인 별명을 못 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2828
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2828
+    }
+   },
+   {
+    "type": "P",
+    "q": "그룹으로 묶은 결과에 조건을 걸려면 어떤 절을 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2870
+    },
+    "vector": {
+     "first": 1,
+     "covered": false,
+     "chars": 2889
+    }
+   },
+   {
+    "type": "P",
+    "q": "테이블 하나가 자기 자신과 연결되는 조인은 뭐라고 해?",
+    "hybrid": {
+     "first": 4,
+     "covered": true,
+     "chars": 2949
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2949
+    }
+   },
+   {
+    "type": "P",
+    "q": "상위 5건만 가져오는 쿼리는 DB마다 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3045
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3045
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름이 같은 컬럼끼리 알아서 연결해 주는 조인은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3008
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3008
+    }
+   },
+   {
+    "type": "P",
+    "q": "값이 비어 있으면 다른 값으로 바꿔 주는 함수는?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2677
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2774
+    }
+   },
+   {
+    "type": "P",
+    "q": "롤백할 중간 지점을 미리 표시해 두는 명령은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2452
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2459
+    }
+   },
+   {
+    "type": "P",
+    "q": "자식 테이블이 부모의 키를 자기 기본키로 쓰는 관계는 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2664
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2664
+    }
+   },
+   {
+    "type": "P",
+    "q": "같은 직원의 바로 이전 행 매출을 가져오고 싶으면 어떤 함수를 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2840
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2853
+    }
+   },
+   {
+    "type": "P",
+    "q": "처음부터 현재 행까지 누적 합계를 구하려면 범위를 어떻게 적어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2840
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2952
+    }
+   },
+   {
+    "type": "C",
+    "q": "정규화를 하면 왜 조인 성능이 떨어질 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2689
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2732
+    }
+   },
+   {
+    "type": "C",
+    "q": "삽입·삭제·갱신 이상현상은 각각 어떤 문제야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2454
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2454
+    }
+   },
+   {
+    "type": "C",
+    "q": "트랜잭션 격리 수준이 높아지면 어떤 장단점이 생겨?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2797
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2691
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 자동 커밋 기본값이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2475
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2520
+    }
+   },
+   {
+    "type": "C",
+    "q": "DDL, DML, DCL, TCL에는 각각 어떤 명령이 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2752
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2752
+    }
+   },
+   {
+    "type": "C",
+    "q": "SELECT 문은 실제로 어떤 순서로 실행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3009
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3017
+    }
+   },
+   {
+    "type": "C",
+    "q": "계층형 질의에서 부모 방향으로 거슬러 올라가려면 PRIOR를 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3039
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3039
+    }
+   },
+   {
+    "type": "C",
+    "q": "LAST_VALUE가 마지막 값이 아니라 현재 행 값만 주는 이유는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2866
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3055
+    }
+   },
+   {
+    "type": "C",
+    "q": "집계함수는 NULL을 어떻게 다루고, COUNT(*)는 어때?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2685
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2685
+    }
+   },
+   {
+    "type": "C",
+    "q": "후보키와 기본키는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2765
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2765
+    }
+   },
+   {
+    "type": "C",
+    "q": "M:N 관계는 테이블로 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2867
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2609
+    }
+   },
+   {
+    "type": "C",
+    "q": "논리적 독립성과 물리적 독립성은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2848
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2611
+    }
+   },
+   {
+    "type": "C",
+    "q": "인위적으로 만든 식별자를 쓰면 어떤 장단점이 있어?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 2778
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 2624
+    }
+   },
+   {
+    "type": "C",
+    "q": "GROUP BY 전에 WHERE로 먼저 거르면 왜 유리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2865
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2977
+    }
+   },
+   {
+    "type": "C",
+    "q": "LIKE에서 %나 _ 문자 자체를 찾으려면 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2747
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2933
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 현재 날짜 함수 이름이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2518
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3029
+    }
+   },
+   {
+    "type": "C",
+    "q": "서브쿼리는 돌려주는 값의 모양에 따라 어떤 종류로 나뉘어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3094
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2968
+    }
+   },
+   {
+    "type": "C",
+    "q": "두 SELECT 결과를 집합 연산자로 합치려면 어떤 조건이 맞아야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3005
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3054
+    }
+   },
+   {
+    "type": "E",
+    "q": "DIKW 피라미드에서 각 단계는 무엇이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2712
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2712
+    }
+   },
+   {
+    "type": "E",
+    "q": "빅데이터의 3V는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2971
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2660
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 3법은 어떤 법들이야?",
+    "hybrid": {
+     "first": 25,
+     "covered": false,
+     "chars": 2547
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2618
+    }
+   },
+   {
+    "type": "E",
+    "q": "Crisp-DM 분석 방법론의 단계는 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2540
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2820
+    }
+   },
+   {
+    "type": "E",
+    "q": "K-means 군집화는 어떤 과정으로 진행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    }
+   },
+   {
+    "type": "E",
+    "q": "VIF가 몇 이상이면 다중공선성이 있다고 봐?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2860
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2860
+    }
+   },
+   {
+    "type": "E",
+    "q": "연관분석에서 지지도, 신뢰도, 향상도는 각각 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2643
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2445
+    }
+   },
+   {
+    "type": "E",
+    "q": "홀드아웃과 K-fold 교차검증은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2666
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2544
+    }
+   },
+   {
+    "type": "P",
+    "q": "데이터를 처음 훑어볼 때 강조하는 네 가지 관점이 뭐야?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 2476
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 2659
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름은 가리고 나이는 구간으로 바꾸는 식의 개인정보 처리 방법에는 뭐가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2589
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2781
+    }
+   },
+   {
+    "type": "P",
+    "q": "비어 있는 값을 비슷한 성향의 다른 응답으로 채우는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2972
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2995
+    }
+   },
+   {
+    "type": "P",
+    "q": "모집단을 층으로 나눈 뒤 같은 비율로 뽑는 방식은 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2427
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2573
+    }
+   },
+   {
+    "type": "P",
+    "q": "표본이 서른 개도 안 될 때 평균을 검정하려면 어떤 분포를 써?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2776
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2930
+    }
+   },
+   {
+    "type": "P",
+    "q": "서로 다른 두 집단의 평균을 비교하는 t검정은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2930
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2930
+    }
+   },
+   {
+    "type": "P",
+    "q": "검정 결과의 유의확률이 기준치보다 작으면 가설을 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2560
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2560
+    }
+   },
+   {
+    "type": "P",
+    "q": "독립변수들끼리 너무 비슷할 때 생기는 문제와 해결법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2761
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2522
+    }
+   },
+   {
+    "type": "P",
+    "q": "변수를 하나씩 빼 가면서 최적의 회귀식을 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2730
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2359
+    }
+   },
+   {
+    "type": "P",
+    "q": "시계열에서 평균을 일정하게 맞추려고 이전 값을 빼는 건 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2852
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2855
+    }
+   },
+   {
+    "type": "P",
+    "q": "복원추출한 여러 데이터셋으로 모델을 따로 학습시킨 뒤 투표로 합치는 앙상블은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2415
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2450
+    }
+   },
+   {
+    "type": "P",
+    "q": "층이 깊어지면 학습이 안 되는 현상은 뭐고 어떤 함수로 해결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2898
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2966
+    }
+   },
+   {
+    "type": "P",
+    "q": "정밀도와 재현율을 하나로 합친 지표는 어떻게 계산해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2888
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2945
+    }
+   },
+   {
+    "type": "P",
+    "q": "군집 사이 거리를 가장 가까운 두 점으로 재는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 레이크는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2679
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2604
+    }
+   },
+   {
+    "type": "C",
+    "q": "빅데이터 시대에 분석 방식이 예전과 어떻게 달라졌어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2642
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2642
+    }
+   },
+   {
+    "type": "C",
+    "q": "개인정보, 가명정보, 익명정보는 어떻게 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2557
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2557
+    }
+   },
+   {
+    "type": "C",
+    "q": "하향식 접근과 상향식 접근은 언제 쓰고 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2838
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2807
+    }
+   },
+   {
+    "type": "C",
+    "q": "폭포수 모델과 나선형 모델은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2873
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2919
+    }
+   },
+   {
+    "type": "C",
+    "q": "IT 프로젝트와 데이터 분석 프로젝트의 우선순위는 각각 어떤 기준으로 정해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2464
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2464
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 조직 구조는 어떤 유형이 있고 각각 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2446
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2726
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 수준 진단 결과는 어떤 유형으로 나뉘고 각각 특징이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2683
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2669
+    }
+   },
+   {
+    "type": "C",
+    "q": "공분산이 0이면 두 변수가 독립이라고 할 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2862
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2782
+    }
+   },
+   {
+    "type": "C",
+    "q": "집락 추출과 층화 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2669
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2669
+    }
+   },
+   {
+    "type": "C",
+    "q": "피어슨 상관분석과 스피어만 상관분석은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2892
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2862
+    }
+   },
+   {
+    "type": "C",
+    "q": "릿지 회귀와 라쏘 회귀는 규제 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2855
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2776
+    }
+   },
+   {
+    "type": "C",
+    "q": "AR 모형과 MA 모형은 어떤 함수를 보고 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2760
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2997
+    }
+   },
+   {
+    "type": "C",
+    "q": "의사결정나무에서 알고리즘별로 노드를 나누는 기준은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2818
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2704
+    }
+   },
+   {
+    "type": "C",
+    "q": "부스팅은 배깅과 달리 왜 병렬처리가 안 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2722
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2807
+    }
+   },
+   {
+    "type": "C",
+    "q": "단층 퍼셉트론은 어떤 한계가 있어서 다층 퍼셉트론이 나왔어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3122
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2957
+    }
+   },
+   {
+    "type": "C",
+    "q": "K-means와 DBSCAN은 군집 수를 정하는 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2890
+    }
+   },
+   {
+    "type": "C",
+    "q": "AIC와 BIC는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2720
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2543
+    }
+   },
+   {
+    "type": "E",
+    "q": "k-익명성은 어떤 공격으로부터 보호해 줘?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2510
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2678
+    }
+   },
+   {
+    "type": "E",
+    "q": "과대표집 방법으로는 어떤 것들이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2584
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 2356
+    }
+   },
+   {
+    "type": "E",
+    "q": "HDFS는 어떤 노드들로 구성돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2253
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2450
+    }
+   },
+   {
+    "type": "E",
+    "q": "Adam 옵티마이저는 무엇을 결합한 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2812
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2802
+    }
+   },
+   {
+    "type": "E",
+    "q": "결측값의 MCAR, MAR, MNAR는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2561
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2920
+    }
+   },
+   {
+    "type": "E",
+    "q": "BERT와 GPT는 구조가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2667
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2814
+    }
+   },
+   {
+    "type": "E",
+    "q": "하이퍼파라미터 튜닝에서 Grid Search와 Random Search는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2708
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2561
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 품질 기준 일곱 가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2441
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2441
+    }
+   },
+   {
+    "type": "P",
+    "q": "개인정보에 노이즈를 섞어서 개인을 침해하지 않고 패턴만 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2678
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2678
+    }
+   },
+   {
+    "type": "P",
+    "q": "민감한 정보의 종류가 충분히 다양해야 한다는 프라이버시 보호 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2549
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2516
+    }
+   },
+   {
+    "type": "P",
+    "q": "서버에 저장장치를 물리적으로 직접 연결하는 방식은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2580
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2580
+    }
+   },
+   {
+    "type": "P",
+    "q": "구조가 가장 단순하고 속도가 빠른 NoSQL 유형은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2724
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2817
+    }
+   },
+   {
+    "type": "P",
+    "q": "차원이 높아질수록 알고리즘 성능이 나빠지는 현상은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2395
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2225
+    }
+   },
+   {
+    "type": "P",
+    "q": "범주마다 컬럼을 하나씩 만들고 해당하는 곳만 1로 표시하는 인코딩은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2697
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2697
+    }
+   },
+   {
+    "type": "P",
+    "q": "많은 쪽 데이터를 일부만 골라 클래스 비율을 맞추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2702
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2828
+    }
+   },
+   {
+    "type": "P",
+    "q": "문장을 의미 있는 단위로 쪼개는 전처리는 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2739
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2476
+    }
+   },
+   {
+    "type": "P",
+    "q": "단어에서 접사를 잘라 기본 형태를 찾는 작업은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2035
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2035
+    }
+   },
+   {
+    "type": "P",
+    "q": "신경망에서 일부 노드를 꺼 두고 학습해서 과적합을 막는 방법은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2617
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2708
+    }
+   },
+   {
+    "type": "P",
+    "q": "RNN에서 과거 정보가 뒤로 전달되지 않는 문제와 그 해결 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2610
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2610
+    }
+   },
+   {
+    "type": "P",
+    "q": "가운데 단어를 보고 주변 단어를 맞히도록 학습하는 임베딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2448
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2430
+    }
+   },
+   {
+    "type": "P",
+    "q": "경사하강법에서 학습률이 너무 크면 어떤 문제가 생겨?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 2802
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 2802
+    }
+   },
+   {
+    "type": "P",
+    "q": "검증 오차가 오르기 시작하면 학습을 멈추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2734
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2802
+    }
+   },
+   {
+    "type": "C",
+    "q": "하둡은 어떤 구성 요소로 이루어져 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2310
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2594
+    }
+   },
+   {
+    "type": "C",
+    "q": "GFS와 HDFS는 어떤 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2131
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2537
+    }
+   },
+   {
+    "type": "C",
+    "q": "관계형 DB와 NoSQL DB는 무엇이 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2609
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2779
+    }
+   },
+   {
+    "type": "C",
+    "q": "NAS와 SAN은 서버와 저장소를 어떻게 연결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2580
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2420
+    }
+   },
+   {
+    "type": "C",
+    "q": "병렬 DBMS와 분산 DBMS는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2345
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2372
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 마트는 무슨 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2895
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2684
+    }
+   },
+   {
+    "type": "C",
+    "q": "변수 선택의 필터, 래퍼, 임베디드 방법은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2529
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2387
+    }
+   },
+   {
+    "type": "C",
+    "q": "PCA와 t-SNE, UMAP은 차원 축소 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2368
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2443
+    }
+   },
+   {
+    "type": "C",
+    "q": "표준화와 정규화(Min-Max)는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2487
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2679
+    }
+   },
+   {
+    "type": "C",
+    "q": "레이블 인코딩에는 어떤 문제가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2741
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2846
+    }
+   },
+   {
+    "type": "C",
+    "q": "CNN은 어떤 층들로 구성되고 각 층은 무슨 역할을 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2549
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2465
+    }
+   },
+   {
+    "type": "C",
+    "q": "오토인코더는 어디에 활용돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2824
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2766
+    }
+   },
+   {
+    "type": "C",
+    "q": "Seq2Seq의 단점을 트랜스포머는 어떻게 개선했어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2735
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2613
+    }
+   },
+   {
+    "type": "C",
+    "q": "BOW, TF-IDF, LSA는 단어를 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2524
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2230
+    }
+   },
+   {
+    "type": "C",
+    "q": "과대적합을 막는 방법을 관점별로 정리하면?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2831
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2770
+    }
+   },
+   {
+    "type": "C",
+    "q": "인포그래픽은 일반적인 분석 시각화와 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2494
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2303
+    }
+   },
+   {
+    "type": "C",
+    "q": "공간 시각화에는 어떤 차트들이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2847
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2847
+    }
+   },
+   {
+    "type": "C",
+    "q": "층화 추출과 집락 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2473
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2473
+    }
+   }
+  ]
+ },
+ "1200/150": {
+  "hybrid": {
+   "n": 118,
+   "hit@1": 101,
+   "hit@4": 116,
+   "mrr": 0.918,
+   "covered@4": 116,
+   "avg_chars": 4316
+  },
+  "vector": {
+   "n": 118,
+   "hit@1": 99,
+   "hit@4": 116,
+   "mrr": 0.904,
+   "covered@4": 116,
+   "avg_chars": 4296
+  },
+  "chunks": {
+   "sqld": 30,
+   "adsp": 33,
+   "bigdata": 50
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "ERD 작성 순서가 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4648
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4301
+    }
+   },
+   {
+    "type": "E",
+    "q": "RANK와 DENSE_RANK는 동점일 때 순위가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4049
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4049
+    }
+   },
+   {
+    "type": "E",
+    "q": "TRUNCATE는 ROLLBACK이 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3992
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4012
+    }
+   },
+   {
+    "type": "E",
+    "q": "WITH GRANT OPTION이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4590
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4072
+    }
+   },
+   {
+    "type": "E",
+    "q": "UNION과 UNION ALL은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4255
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4352
+    }
+   },
+   {
+    "type": "E",
+    "q": "NTILE은 어떤 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3987
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3960
+    }
+   },
+   {
+    "type": "E",
+    "q": "REGEXP_SUBSTR는 뭘 하는 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4294
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4609
+    }
+   },
+   {
+    "type": "E",
+    "q": "ROLLUP이랑 CUBE는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4059
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4275
+    }
+   },
+   {
+    "type": "P",
+    "q": "빈 값이 들어 있는 행을 정렬하면 맨 위로 가, 맨 아래로 가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4223
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4223
+    }
+   },
+   {
+    "type": "P",
+    "q": "SELECT에서 지은 별명을 정렬 구문에서는 쓸 수 있는 건 왜야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4371
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4026
+    }
+   },
+   {
+    "type": "P",
+    "q": "조건절에서는 왜 SELECT에서 붙인 별명을 못 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4368
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4368
+    }
+   },
+   {
+    "type": "P",
+    "q": "그룹으로 묶은 결과에 조건을 걸려면 어떤 절을 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4382
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4382
+    }
+   },
+   {
+    "type": "P",
+    "q": "테이블 하나가 자기 자신과 연결되는 조인은 뭐라고 해?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 4624
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4728
+    }
+   },
+   {
+    "type": "P",
+    "q": "상위 5건만 가져오는 쿼리는 DB마다 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4360
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4051
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름이 같은 컬럼끼리 알아서 연결해 주는 조인은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4728
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4709
+    }
+   },
+   {
+    "type": "P",
+    "q": "값이 비어 있으면 다른 값으로 바꿔 주는 함수는?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4444
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4281
+    }
+   },
+   {
+    "type": "P",
+    "q": "롤백할 중간 지점을 미리 표시해 두는 명령은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4042
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4137
+    }
+   },
+   {
+    "type": "P",
+    "q": "자식 테이블이 부모의 키를 자기 기본키로 쓰는 관계는 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4387
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4387
+    }
+   },
+   {
+    "type": "P",
+    "q": "같은 직원의 바로 이전 행 매출을 가져오고 싶으면 어떤 함수를 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3960
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4395
+    }
+   },
+   {
+    "type": "P",
+    "q": "처음부터 현재 행까지 누적 합계를 구하려면 범위를 어떻게 적어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3960
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4238
+    }
+   },
+   {
+    "type": "C",
+    "q": "정규화를 하면 왜 조인 성능이 떨어질 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4380
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4380
+    }
+   },
+   {
+    "type": "C",
+    "q": "삽입·삭제·갱신 이상현상은 각각 어떤 문제야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4280
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 3785
+    }
+   },
+   {
+    "type": "C",
+    "q": "트랜잭션 격리 수준이 높아지면 어떤 장단점이 생겨?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 3936
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 3936
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 자동 커밋 기본값이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3884
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3895
+    }
+   },
+   {
+    "type": "C",
+    "q": "DDL, DML, DCL, TCL에는 각각 어떤 명령이 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4011
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4011
+    }
+   },
+   {
+    "type": "C",
+    "q": "SELECT 문은 실제로 어떤 순서로 실행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4370
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4051
+    }
+   },
+   {
+    "type": "C",
+    "q": "계층형 질의에서 부모 방향으로 거슬러 올라가려면 PRIOR를 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4370
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4370
+    }
+   },
+   {
+    "type": "C",
+    "q": "LAST_VALUE가 마지막 값이 아니라 현재 행 값만 주는 이유는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4026
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3960
+    }
+   },
+   {
+    "type": "C",
+    "q": "집계함수는 NULL을 어떻게 다루고, COUNT(*)는 어때?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4553
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4262
+    }
+   },
+   {
+    "type": "C",
+    "q": "후보키와 기본키는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4247
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4247
+    }
+   },
+   {
+    "type": "C",
+    "q": "M:N 관계는 테이블로 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4543
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4543
+    }
+   },
+   {
+    "type": "C",
+    "q": "논리적 독립성과 물리적 독립성은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4090
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4090
+    }
+   },
+   {
+    "type": "C",
+    "q": "인위적으로 만든 식별자를 쓰면 어떤 장단점이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4015
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4015
+    }
+   },
+   {
+    "type": "C",
+    "q": "GROUP BY 전에 WHERE로 먼저 거르면 왜 유리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4329
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4329
+    }
+   },
+   {
+    "type": "C",
+    "q": "LIKE에서 %나 _ 문자 자체를 찾으려면 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4433
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4433
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 현재 날짜 함수 이름이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3464
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3854
+    }
+   },
+   {
+    "type": "C",
+    "q": "서브쿼리는 돌려주는 값의 모양에 따라 어떤 종류로 나뉘어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4319
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4373
+    }
+   },
+   {
+    "type": "C",
+    "q": "두 SELECT 결과를 집합 연산자로 합치려면 어떤 조건이 맞아야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4700
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4394
+    }
+   },
+   {
+    "type": "E",
+    "q": "DIKW 피라미드에서 각 단계는 무엇이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4310
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4285
+    }
+   },
+   {
+    "type": "E",
+    "q": "빅데이터의 3V는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4539
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4539
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 3법은 어떤 법들이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4524
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4524
+    }
+   },
+   {
+    "type": "E",
+    "q": "Crisp-DM 분석 방법론의 단계는 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3920
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3920
+    }
+   },
+   {
+    "type": "E",
+    "q": "K-means 군집화는 어떤 과정으로 진행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4110
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4110
+    }
+   },
+   {
+    "type": "E",
+    "q": "VIF가 몇 이상이면 다중공선성이 있다고 봐?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4489
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4489
+    }
+   },
+   {
+    "type": "E",
+    "q": "연관분석에서 지지도, 신뢰도, 향상도는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4142
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3964
+    }
+   },
+   {
+    "type": "E",
+    "q": "홀드아웃과 K-fold 교차검증은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4511
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4337
+    }
+   },
+   {
+    "type": "P",
+    "q": "데이터를 처음 훑어볼 때 강조하는 네 가지 관점이 뭐야?",
+    "hybrid": {
+     "first": 5,
+     "covered": false,
+     "chars": 4325
+    },
+    "vector": {
+     "first": 6,
+     "covered": false,
+     "chars": 4325
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름은 가리고 나이는 구간으로 바꾸는 식의 개인정보 처리 방법에는 뭐가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4496
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4496
+    }
+   },
+   {
+    "type": "P",
+    "q": "비어 있는 값을 비슷한 성향의 다른 응답으로 채우는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4385
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4163
+    }
+   },
+   {
+    "type": "P",
+    "q": "모집단을 층으로 나눈 뒤 같은 비율로 뽑는 방식은 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3823
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4127
+    }
+   },
+   {
+    "type": "P",
+    "q": "표본이 서른 개도 안 될 때 평균을 검정하려면 어떤 분포를 써?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 4418
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 4418
+    }
+   },
+   {
+    "type": "P",
+    "q": "서로 다른 두 집단의 평균을 비교하는 t검정은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4263
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4263
+    }
+   },
+   {
+    "type": "P",
+    "q": "검정 결과의 유의확률이 기준치보다 작으면 가설을 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4513
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4291
+    }
+   },
+   {
+    "type": "P",
+    "q": "독립변수들끼리 너무 비슷할 때 생기는 문제와 해결법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4489
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4616
+    }
+   },
+   {
+    "type": "P",
+    "q": "변수를 하나씩 빼 가면서 최적의 회귀식을 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4556
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4539
+    }
+   },
+   {
+    "type": "P",
+    "q": "시계열에서 평균을 일정하게 맞추려고 이전 값을 빼는 건 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4005
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4005
+    }
+   },
+   {
+    "type": "P",
+    "q": "복원추출한 여러 데이터셋으로 모델을 따로 학습시킨 뒤 투표로 합치는 앙상블은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4778
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4473
+    }
+   },
+   {
+    "type": "P",
+    "q": "층이 깊어지면 학습이 안 되는 현상은 뭐고 어떤 함수로 해결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4594
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4594
+    }
+   },
+   {
+    "type": "P",
+    "q": "정밀도와 재현율을 하나로 합친 지표는 어떻게 계산해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4146
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3965
+    }
+   },
+   {
+    "type": "P",
+    "q": "군집 사이 거리를 가장 가까운 두 점으로 재는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4314
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4314
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 레이크는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4501
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4501
+    }
+   },
+   {
+    "type": "C",
+    "q": "빅데이터 시대에 분석 방식이 예전과 어떻게 달라졌어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4250
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4161
+    }
+   },
+   {
+    "type": "C",
+    "q": "개인정보, 가명정보, 익명정보는 어떻게 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4298
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4348
+    }
+   },
+   {
+    "type": "C",
+    "q": "하향식 접근과 상향식 접근은 언제 쓰고 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4300
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4161
+    }
+   },
+   {
+    "type": "C",
+    "q": "폭포수 모델과 나선형 모델은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4260
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4260
+    }
+   },
+   {
+    "type": "C",
+    "q": "IT 프로젝트와 데이터 분석 프로젝트의 우선순위는 각각 어떤 기준으로 정해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4069
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4069
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 조직 구조는 어떤 유형이 있고 각각 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4163
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4178
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 수준 진단 결과는 어떤 유형으로 나뉘고 각각 특징이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4359
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4178
+    }
+   },
+   {
+    "type": "C",
+    "q": "공분산이 0이면 두 변수가 독립이라고 할 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4510
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4510
+    }
+   },
+   {
+    "type": "C",
+    "q": "집락 추출과 층화 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4205
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4205
+    }
+   },
+   {
+    "type": "C",
+    "q": "피어슨 상관분석과 스피어만 상관분석은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4111
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4111
+    }
+   },
+   {
+    "type": "C",
+    "q": "릿지 회귀와 라쏘 회귀는 규제 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4602
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4602
+    }
+   },
+   {
+    "type": "C",
+    "q": "AR 모형과 MA 모형은 어떤 함수를 보고 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4539
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4539
+    }
+   },
+   {
+    "type": "C",
+    "q": "의사결정나무에서 알고리즘별로 노드를 나누는 기준은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4311
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4456
+    }
+   },
+   {
+    "type": "C",
+    "q": "부스팅은 배깅과 달리 왜 병렬처리가 안 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4689
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4473
+    }
+   },
+   {
+    "type": "C",
+    "q": "단층 퍼셉트론은 어떤 한계가 있어서 다층 퍼셉트론이 나왔어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4549
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4473
+    }
+   },
+   {
+    "type": "C",
+    "q": "K-means와 DBSCAN은 군집 수를 정하는 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4189
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4189
+    }
+   },
+   {
+    "type": "C",
+    "q": "AIC와 BIC는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4313
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4458
+    }
+   },
+   {
+    "type": "E",
+    "q": "k-익명성은 어떤 공격으로부터 보호해 줘?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4619
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4674
+    }
+   },
+   {
+    "type": "E",
+    "q": "과대표집 방법으로는 어떤 것들이 있어?",
+    "hybrid": {
+     "first": 6,
+     "covered": false,
+     "chars": 4205
+    },
+    "vector": {
+     "first": 10,
+     "covered": false,
+     "chars": 4027
+    }
+   },
+   {
+    "type": "E",
+    "q": "HDFS는 어떤 노드들로 구성돼?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4314
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4326
+    }
+   },
+   {
+    "type": "E",
+    "q": "Adam 옵티마이저는 무엇을 결합한 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4655
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4589
+    }
+   },
+   {
+    "type": "E",
+    "q": "결측값의 MCAR, MAR, MNAR는 각각 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4340
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4199
+    }
+   },
+   {
+    "type": "E",
+    "q": "BERT와 GPT는 구조가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4409
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4409
+    }
+   },
+   {
+    "type": "E",
+    "q": "하이퍼파라미터 튜닝에서 Grid Search와 Random Search는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4575
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4381
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 품질 기준 일곱 가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4429
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4511
+    }
+   },
+   {
+    "type": "P",
+    "q": "개인정보에 노이즈를 섞어서 개인을 침해하지 않고 패턴만 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4436
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4436
+    }
+   },
+   {
+    "type": "P",
+    "q": "민감한 정보의 종류가 충분히 다양해야 한다는 프라이버시 보호 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4604
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4676
+    }
+   },
+   {
+    "type": "P",
+    "q": "서버에 저장장치를 물리적으로 직접 연결하는 방식은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4183
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4150
+    }
+   },
+   {
+    "type": "P",
+    "q": "구조가 가장 단순하고 속도가 빠른 NoSQL 유형은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4058
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4150
+    }
+   },
+   {
+    "type": "P",
+    "q": "차원이 높아질수록 알고리즘 성능이 나빠지는 현상은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4401
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4349
+    }
+   },
+   {
+    "type": "P",
+    "q": "범주마다 컬럼을 하나씩 만들고 해당하는 곳만 1로 표시하는 인코딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4525
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4521
+    }
+   },
+   {
+    "type": "P",
+    "q": "많은 쪽 데이터를 일부만 골라 클래스 비율을 맞추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4149
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4181
+    }
+   },
+   {
+    "type": "P",
+    "q": "문장을 의미 있는 단위로 쪼개는 전처리는 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4255
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4288
+    }
+   },
+   {
+    "type": "P",
+    "q": "단어에서 접사를 잘라 기본 형태를 찾는 작업은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4354
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4251
+    }
+   },
+   {
+    "type": "P",
+    "q": "신경망에서 일부 노드를 꺼 두고 학습해서 과적합을 막는 방법은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4402
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4304
+    }
+   },
+   {
+    "type": "P",
+    "q": "RNN에서 과거 정보가 뒤로 전달되지 않는 문제와 그 해결 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4462
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4462
+    }
+   },
+   {
+    "type": "P",
+    "q": "가운데 단어를 보고 주변 단어를 맞히도록 학습하는 임베딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4265
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4541
+    }
+   },
+   {
+    "type": "P",
+    "q": "경사하강법에서 학습률이 너무 크면 어떤 문제가 생겨?",
+    "hybrid": {
+     "first": 4,
+     "covered": true,
+     "chars": 4579
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 4579
+    }
+   },
+   {
+    "type": "P",
+    "q": "검증 오차가 오르기 시작하면 학습을 멈추는 방법은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4338
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 4579
+    }
+   },
+   {
+    "type": "C",
+    "q": "하둡은 어떤 구성 요소로 이루어져 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4393
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4393
+    }
+   },
+   {
+    "type": "C",
+    "q": "GFS와 HDFS는 어떤 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4543
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4326
+    }
+   },
+   {
+    "type": "C",
+    "q": "관계형 DB와 NoSQL DB는 무엇이 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4150
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4150
+    }
+   },
+   {
+    "type": "C",
+    "q": "NAS와 SAN은 서버와 저장소를 어떻게 연결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4271
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4296
+    }
+   },
+   {
+    "type": "C",
+    "q": "병렬 DBMS와 분산 DBMS는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4142
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4140
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 마트는 무슨 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4306
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4263
+    }
+   },
+   {
+    "type": "C",
+    "q": "변수 선택의 필터, 래퍼, 임베디드 방법은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4333
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4333
+    }
+   },
+   {
+    "type": "C",
+    "q": "PCA와 t-SNE, UMAP은 차원 축소 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4247
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4123
+    }
+   },
+   {
+    "type": "C",
+    "q": "표준화와 정규화(Min-Max)는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4172
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4272
+    }
+   },
+   {
+    "type": "C",
+    "q": "레이블 인코딩에는 어떤 문제가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4591
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4544
+    }
+   },
+   {
+    "type": "C",
+    "q": "CNN은 어떤 층들로 구성되고 각 층은 무슨 역할을 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4428
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4402
+    }
+   },
+   {
+    "type": "C",
+    "q": "오토인코더는 어디에 활용돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4495
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4486
+    }
+   },
+   {
+    "type": "C",
+    "q": "Seq2Seq의 단점을 트랜스포머는 어떻게 개선했어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4424
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4494
+    }
+   },
+   {
+    "type": "C",
+    "q": "BOW, TF-IDF, LSA는 단어를 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4234
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4234
+    }
+   },
+   {
+    "type": "C",
+    "q": "과대적합을 막는 방법을 관점별로 정리하면?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4282
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 4282
+    }
+   },
+   {
+    "type": "C",
+    "q": "인포그래픽은 일반적인 분석 시각화와 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4552
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4552
+    }
+   },
+   {
+    "type": "C",
+    "q": "공간 시각화에는 어떤 차트들이 있어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4034
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4034
+    }
+   },
+   {
+    "type": "C",
+    "q": "층화 추출과 집락 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3684
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3916
+    }
+   }
+  ]
+ },
+ "1600/200": {
+  "hybrid": {
+   "n": 118,
+   "hit@1": 100,
+   "hit@4": 116,
+   "mrr": 0.913,
+   "covered@4": 116,
+   "avg_chars": 5901
+  },
+  "vector": {
+   "n": 118,
+   "hit@1": 101,
+   "hit@4": 115,
+   "mrr": 0.908,
+   "covered@4": 115,
+   "avg_chars": 5850
+  },
+  "chunks": {
+   "sqld": 21,
+   "adsp": 25,
+   "bigdata": 38
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "ERD 작성 순서가 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6239
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6209
+    }
+   },
+   {
+    "type": "E",
+    "q": "RANK와 DENSE_RANK는 동점일 때 순위가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6125
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6125
+    }
+   },
+   {
+    "type": "E",
+    "q": "TRUNCATE는 ROLLBACK이 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5910
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5910
+    }
+   },
+   {
+    "type": "E",
+    "q": "WITH GRANT OPTION이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5961
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5922
+    }
+   },
+   {
+    "type": "E",
+    "q": "UNION과 UNION ALL은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6114
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6331
+    }
+   },
+   {
+    "type": "E",
+    "q": "NTILE은 어떤 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5933
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5933
+    }
+   },
+   {
+    "type": "E",
+    "q": "REGEXP_SUBSTR는 뭘 하는 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5997
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5777
+    }
+   },
+   {
+    "type": "E",
+    "q": "ROLLUP이랑 CUBE는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5830
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6165
+    }
+   },
+   {
+    "type": "P",
+    "q": "빈 값이 들어 있는 행을 정렬하면 맨 위로 가, 맨 아래로 가?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6108
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6108
+    }
+   },
+   {
+    "type": "P",
+    "q": "SELECT에서 지은 별명을 정렬 구문에서는 쓸 수 있는 건 왜야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6292
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6260
+    }
+   },
+   {
+    "type": "P",
+    "q": "조건절에서는 왜 SELECT에서 붙인 별명을 못 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6314
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6262
+    }
+   },
+   {
+    "type": "P",
+    "q": "그룹으로 묶은 결과에 조건을 걸려면 어떤 절을 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6260
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6260
+    }
+   },
+   {
+    "type": "P",
+    "q": "테이블 하나가 자기 자신과 연결되는 조인은 뭐라고 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6209
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6209
+    }
+   },
+   {
+    "type": "P",
+    "q": "상위 5건만 가져오는 쿼리는 DB마다 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6277
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6238
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름이 같은 컬럼끼리 알아서 연결해 주는 조인은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6239
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6239
+    }
+   },
+   {
+    "type": "P",
+    "q": "값이 비어 있으면 다른 값으로 바꿔 주는 함수는?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6008
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5524
+    }
+   },
+   {
+    "type": "P",
+    "q": "롤백할 중간 지점을 미리 표시해 두는 명령은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6073
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 6111
+    }
+   },
+   {
+    "type": "P",
+    "q": "자식 테이블이 부모의 키를 자기 기본키로 쓰는 관계는 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6197
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6197
+    }
+   },
+   {
+    "type": "P",
+    "q": "같은 직원의 바로 이전 행 매출을 가져오고 싶으면 어떤 함수를 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5933
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5883
+    }
+   },
+   {
+    "type": "P",
+    "q": "처음부터 현재 행까지 누적 합계를 구하려면 범위를 어떻게 적어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6186
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6108
+    }
+   },
+   {
+    "type": "C",
+    "q": "정규화를 하면 왜 조인 성능이 떨어질 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6277
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6277
+    }
+   },
+   {
+    "type": "C",
+    "q": "삽입·삭제·갱신 이상현상은 각각 어떤 문제야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6082
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5988
+    }
+   },
+   {
+    "type": "C",
+    "q": "트랜잭션 격리 수준이 높아지면 어떤 장단점이 생겨?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5988
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5988
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 자동 커밋 기본값이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6023
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6011
+    }
+   },
+   {
+    "type": "C",
+    "q": "DDL, DML, DCL, TCL에는 각각 어떤 명령이 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6034
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6034
+    }
+   },
+   {
+    "type": "C",
+    "q": "SELECT 문은 실제로 어떤 순서로 실행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6292
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6242
+    }
+   },
+   {
+    "type": "C",
+    "q": "계층형 질의에서 부모 방향으로 거슬러 올라가려면 PRIOR를 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6165
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6167
+    }
+   },
+   {
+    "type": "C",
+    "q": "LAST_VALUE가 마지막 값이 아니라 현재 행 값만 주는 이유는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5883
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5883
+    }
+   },
+   {
+    "type": "C",
+    "q": "집계함수는 NULL을 어떻게 다루고, COUNT(*)는 어때?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5958
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5973
+    }
+   },
+   {
+    "type": "C",
+    "q": "후보키와 기본키는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6158
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6146
+    }
+   },
+   {
+    "type": "C",
+    "q": "M:N 관계는 테이블로 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6197
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6269
+    }
+   },
+   {
+    "type": "C",
+    "q": "논리적 독립성과 물리적 독립성은 뭐가 달라?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 6209
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 6144
+    }
+   },
+   {
+    "type": "C",
+    "q": "인위적으로 만든 식별자를 쓰면 어떤 장단점이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6158
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6158
+    }
+   },
+   {
+    "type": "C",
+    "q": "GROUP BY 전에 WHERE로 먼저 거르면 왜 유리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6260
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6260
+    }
+   },
+   {
+    "type": "C",
+    "q": "LIKE에서 %나 _ 문자 자체를 찾으려면 어떻게 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5736
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5736
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 현재 날짜 함수 이름이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5560
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5766
+    }
+   },
+   {
+    "type": "C",
+    "q": "서브쿼리는 돌려주는 값의 모양에 따라 어떤 종류로 나뉘어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6314
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6331
+    }
+   },
+   {
+    "type": "C",
+    "q": "두 SELECT 결과를 집합 연산자로 합치려면 어떤 조건이 맞아야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6331
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 6331
+    }
+   },
+   {
+    "type": "E",
+    "q": "DIKW 피라미드에서 각 단계는 무엇이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6239
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6229
+    }
+   },
+   {
+    "type": "E",
+    "q": "빅데이터의 3V는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5915
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5915
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 3법은 어떤 법들이야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6091
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6048
+    }
+   },
+   {
+    "type": "E",
+    "q": "Crisp-DM 분석 방법론의 단계는 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6103
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6103
+    }
+   },
+   {
+    "type": "E",
+    "q": "K-means 군집화는 어떤 과정으로 진행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6207
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6207
+    }
+   },
+   {
+    "type": "E",
+    "q": "VIF가 몇 이상이면 다중공선성이 있다고 봐?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5866
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5866
+    }
+   },
+   {
+    "type": "E",
+    "q": "연관분석에서 지지도, 신뢰도, 향상도는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5660
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5098
+    }
+   },
+   {
+    "type": "E",
+    "q": "홀드아웃과 K-fold 교차검증은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5760
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4918
+    }
+   },
+   {
+    "type": "P",
+    "q": "데이터를 처음 훑어볼 때 강조하는 네 가지 관점이 뭐야?",
+    "hybrid": {
+     "first": 5,
+     "covered": false,
+     "chars": 6236
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 6236
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름은 가리고 나이는 구간으로 바꾸는 식의 개인정보 처리 방법에는 뭐가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6091
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6004
+    }
+   },
+   {
+    "type": "P",
+    "q": "비어 있는 값을 비슷한 성향의 다른 응답으로 채우는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6164
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5466
+    }
+   },
+   {
+    "type": "P",
+    "q": "모집단을 층으로 나눈 뒤 같은 비율로 뽑는 방식은 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5486
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5561
+    }
+   },
+   {
+    "type": "P",
+    "q": "표본이 서른 개도 안 될 때 평균을 검정하려면 어떤 분포를 써?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 5322
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 5322
+    }
+   },
+   {
+    "type": "P",
+    "q": "서로 다른 두 집단의 평균을 비교하는 t검정은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5291
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5291
+    }
+   },
+   {
+    "type": "P",
+    "q": "검정 결과의 유의확률이 기준치보다 작으면 가설을 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5390
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5861
+    }
+   },
+   {
+    "type": "P",
+    "q": "독립변수들끼리 너무 비슷할 때 생기는 문제와 해결법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5959
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5866
+    }
+   },
+   {
+    "type": "P",
+    "q": "변수를 하나씩 빼 가면서 최적의 회귀식을 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5872
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5720
+    }
+   },
+   {
+    "type": "P",
+    "q": "시계열에서 평균을 일정하게 맞추려고 이전 값을 빼는 건 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5268
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5739
+    }
+   },
+   {
+    "type": "P",
+    "q": "복원추출한 여러 데이터셋으로 모델을 따로 학습시킨 뒤 투표로 합치는 앙상블은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5219
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4672
+    }
+   },
+   {
+    "type": "P",
+    "q": "층이 깊어지면 학습이 안 되는 현상은 뭐고 어떤 함수로 해결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5107
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5107
+    }
+   },
+   {
+    "type": "P",
+    "q": "정밀도와 재현율을 하나로 합친 지표는 어떻게 계산해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5040
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5007
+    }
+   },
+   {
+    "type": "P",
+    "q": "군집 사이 거리를 가장 가까운 두 점으로 재는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6195
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5557
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 레이크는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6121
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6121
+    }
+   },
+   {
+    "type": "C",
+    "q": "빅데이터 시대에 분석 방식이 예전과 어떻게 달라졌어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6062
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6062
+    }
+   },
+   {
+    "type": "C",
+    "q": "개인정보, 가명정보, 익명정보는 어떻게 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6123
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6123
+    }
+   },
+   {
+    "type": "C",
+    "q": "하향식 접근과 상향식 접근은 언제 쓰고 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6224
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6190
+    }
+   },
+   {
+    "type": "C",
+    "q": "폭포수 모델과 나선형 모델은 뭐가 달라?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 5585
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 4955
+    }
+   },
+   {
+    "type": "C",
+    "q": "IT 프로젝트와 데이터 분석 프로젝트의 우선순위는 각각 어떤 기준으로 정해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6105
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6103
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 조직 구조는 어떤 유형이 있고 각각 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6103
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6103
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 수준 진단 결과는 어떤 유형으로 나뉘고 각각 특징이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6087
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6072
+    }
+   },
+   {
+    "type": "C",
+    "q": "공분산이 0이면 두 변수가 독립이라고 할 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5362
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5317
+    }
+   },
+   {
+    "type": "C",
+    "q": "집락 추출과 층화 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5560
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 5560
+    }
+   },
+   {
+    "type": "C",
+    "q": "피어슨 상관분석과 스피어만 상관분석은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5368
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5317
+    }
+   },
+   {
+    "type": "C",
+    "q": "릿지 회귀와 라쏘 회귀는 규제 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5901
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5901
+    }
+   },
+   {
+    "type": "C",
+    "q": "AR 모형과 MA 모형은 어떤 함수를 보고 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5749
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5704
+    }
+   },
+   {
+    "type": "C",
+    "q": "의사결정나무에서 알고리즘별로 노드를 나누는 기준은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4975
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5039
+    }
+   },
+   {
+    "type": "C",
+    "q": "부스팅은 배깅과 달리 왜 병렬처리가 안 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5068
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4672
+    }
+   },
+   {
+    "type": "C",
+    "q": "단층 퍼셉트론은 어떤 한계가 있어서 다층 퍼셉트론이 나왔어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5115
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4672
+    }
+   },
+   {
+    "type": "C",
+    "q": "K-means와 DBSCAN은 군집 수를 정하는 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6147
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6098
+    }
+   },
+   {
+    "type": "C",
+    "q": "AIC와 BIC는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5896
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5549
+    }
+   },
+   {
+    "type": "E",
+    "q": "k-익명성은 어떤 공격으로부터 보호해 줘?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6194
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6173
+    }
+   },
+   {
+    "type": "E",
+    "q": "과대표집 방법으로는 어떤 것들이 있어?",
+    "hybrid": {
+     "first": 5,
+     "covered": false,
+     "chars": 6155
+    },
+    "vector": {
+     "first": 9,
+     "covered": false,
+     "chars": 5918
+    }
+   },
+   {
+    "type": "E",
+    "q": "HDFS는 어떤 노드들로 구성돼?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6086
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 6134
+    }
+   },
+   {
+    "type": "E",
+    "q": "Adam 옵티마이저는 무엇을 결합한 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5736
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5736
+    }
+   },
+   {
+    "type": "E",
+    "q": "결측값의 MCAR, MAR, MNAR는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5799
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5799
+    }
+   },
+   {
+    "type": "E",
+    "q": "BERT와 GPT는 구조가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "E",
+    "q": "하이퍼파라미터 튜닝에서 Grid Search와 Random Search는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5787
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5736
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 품질 기준 일곱 가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5802
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6143
+    }
+   },
+   {
+    "type": "P",
+    "q": "개인정보에 노이즈를 섞어서 개인을 침해하지 않고 패턴만 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5957
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5950
+    }
+   },
+   {
+    "type": "P",
+    "q": "민감한 정보의 종류가 충분히 다양해야 한다는 프라이버시 보호 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6332
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6258
+    }
+   },
+   {
+    "type": "P",
+    "q": "서버에 저장장치를 물리적으로 직접 연결하는 방식은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6289
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6237
+    }
+   },
+   {
+    "type": "P",
+    "q": "구조가 가장 단순하고 속도가 빠른 NoSQL 유형은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5998
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 6164
+    }
+   },
+   {
+    "type": "P",
+    "q": "차원이 높아질수록 알고리즘 성능이 나빠지는 현상은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6303
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6303
+    }
+   },
+   {
+    "type": "P",
+    "q": "범주마다 컬럼을 하나씩 만들고 해당하는 곳만 1로 표시하는 인코딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5581
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5583
+    }
+   },
+   {
+    "type": "P",
+    "q": "많은 쪽 데이터를 일부만 골라 클래스 비율을 맞추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5539
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5934
+    }
+   },
+   {
+    "type": "P",
+    "q": "문장을 의미 있는 단위로 쪼개는 전처리는 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5583
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5564
+    }
+   },
+   {
+    "type": "P",
+    "q": "단어에서 접사를 잘라 기본 형태를 찾는 작업은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4680
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4680
+    }
+   },
+   {
+    "type": "P",
+    "q": "신경망에서 일부 노드를 꺼 두고 학습해서 과적합을 막는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6078
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "P",
+    "q": "RNN에서 과거 정보가 뒤로 전달되지 않는 문제와 그 해결 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "P",
+    "q": "가운데 단어를 보고 주변 단어를 맞히도록 학습하는 임베딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5624
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "P",
+    "q": "경사하강법에서 학습률이 너무 크면 어떤 문제가 생겨?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5810
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 5787
+    }
+   },
+   {
+    "type": "P",
+    "q": "검증 오차가 오르기 시작하면 학습을 멈추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6179
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 5787
+    }
+   },
+   {
+    "type": "C",
+    "q": "하둡은 어떤 구성 요소로 이루어져 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6122
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6123
+    }
+   },
+   {
+    "type": "C",
+    "q": "GFS와 HDFS는 어떤 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6086
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6134
+    }
+   },
+   {
+    "type": "C",
+    "q": "관계형 DB와 NoSQL DB는 무엇이 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6310
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 6164
+    }
+   },
+   {
+    "type": "C",
+    "q": "NAS와 SAN은 서버와 저장소를 어떻게 연결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6136
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5903
+    }
+   },
+   {
+    "type": "C",
+    "q": "병렬 DBMS와 분산 DBMS는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6267
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6164
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 마트는 무슨 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6143
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6143
+    }
+   },
+   {
+    "type": "C",
+    "q": "변수 선택의 필터, 래퍼, 임베디드 방법은 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5861
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5921
+    }
+   },
+   {
+    "type": "C",
+    "q": "PCA와 t-SNE, UMAP은 차원 축소 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5915
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5695
+    }
+   },
+   {
+    "type": "C",
+    "q": "표준화와 정규화(Min-Max)는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5591
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5591
+    }
+   },
+   {
+    "type": "C",
+    "q": "레이블 인코딩에는 어떤 문제가 있어?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 5670
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 5741
+    }
+   },
+   {
+    "type": "C",
+    "q": "CNN은 어떤 층들로 구성되고 각 층은 무슨 역할을 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5883
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "C",
+    "q": "오토인코더는 어디에 활용돼?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5839
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5839
+    }
+   },
+   {
+    "type": "C",
+    "q": "Seq2Seq의 단점을 트랜스포머는 어떻게 개선했어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 6019
+    }
+   },
+   {
+    "type": "C",
+    "q": "BOW, TF-IDF, LSA는 단어를 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5678
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5724
+    }
+   },
+   {
+    "type": "C",
+    "q": "과대적합을 막는 방법을 관점별로 정리하면?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 6157
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 6179
+    }
+   },
+   {
+    "type": "C",
+    "q": "인포그래픽은 일반적인 분석 시각화와 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4599
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4613
+    }
+   },
+   {
+    "type": "C",
+    "q": "공간 시각화에는 어떤 차트들이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5606
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4549
+    }
+   },
+   {
+    "type": "C",
+    "q": "층화 추출과 집락 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5089
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5089
+    }
+   }
+  ]
+ },
+ "2400/300": {
+  "hybrid": {
+   "n": 118,
+   "hit@1": 95,
+   "hit@4": 116,
+   "mrr": 0.892,
+   "covered@4": 115,
+   "avg_chars": 9013
+  },
+  "vector": {
+   "n": 118,
+   "hit@1": 89,
+   "hit@4": 114,
+   "mrr": 0.857,
+   "covered@4": 113,
+   "avg_chars": 9034
+  },
+  "chunks": {
+   "sqld": 14,
+   "adsp": 16,
+   "bigdata": 24
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "ERD 작성 순서가 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8892
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8949
+    }
+   },
+   {
+    "type": "E",
+    "q": "RANK와 DENSE_RANK는 동점일 때 순위가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9385
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9401
+    }
+   },
+   {
+    "type": "E",
+    "q": "TRUNCATE는 ROLLBACK이 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9105
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9105
+    }
+   },
+   {
+    "type": "E",
+    "q": "WITH GRANT OPTION이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9145
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9145
+    }
+   },
+   {
+    "type": "E",
+    "q": "UNION과 UNION ALL은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9272
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9406
+    }
+   },
+   {
+    "type": "E",
+    "q": "NTILE은 어떤 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8847
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9027
+    }
+   },
+   {
+    "type": "E",
+    "q": "REGEXP_SUBSTR는 뭘 하는 함수야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8965
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8965
+    }
+   },
+   {
+    "type": "E",
+    "q": "ROLLUP이랑 CUBE는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9119
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9354
+    }
+   },
+   {
+    "type": "P",
+    "q": "빈 값이 들어 있는 행을 정렬하면 맨 위로 가, 맨 아래로 가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9345
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9345
+    }
+   },
+   {
+    "type": "P",
+    "q": "SELECT에서 지은 별명을 정렬 구문에서는 쓸 수 있는 건 왜야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9139
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9217
+    }
+   },
+   {
+    "type": "P",
+    "q": "조건절에서는 왜 SELECT에서 붙인 별명을 못 써?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 9217
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9217
+    }
+   },
+   {
+    "type": "P",
+    "q": "그룹으로 묶은 결과에 조건을 걸려면 어떤 절을 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": false,
+     "chars": 9350
+    },
+    "vector": {
+     "first": 1,
+     "covered": false,
+     "chars": 9350
+    }
+   },
+   {
+    "type": "P",
+    "q": "테이블 하나가 자기 자신과 연결되는 조인은 뭐라고 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9503
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9416
+    }
+   },
+   {
+    "type": "P",
+    "q": "상위 5건만 가져오는 쿼리는 DB마다 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9361
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9361
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름이 같은 컬럼끼리 알아서 연결해 주는 조인은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9236
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9179
+    }
+   },
+   {
+    "type": "P",
+    "q": "값이 비어 있으면 다른 값으로 바꿔 주는 함수는?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9110
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8685
+    }
+   },
+   {
+    "type": "P",
+    "q": "롤백할 중간 지점을 미리 표시해 두는 명령은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9180
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9098
+    }
+   },
+   {
+    "type": "P",
+    "q": "자식 테이블이 부모의 키를 자기 기본키로 쓰는 관계는 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9420
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9333
+    }
+   },
+   {
+    "type": "P",
+    "q": "같은 직원의 바로 이전 행 매출을 가져오고 싶으면 어떤 함수를 써?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9027
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9107
+    }
+   },
+   {
+    "type": "P",
+    "q": "처음부터 현재 행까지 누적 합계를 구하려면 범위를 어떻게 적어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9107
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8847
+    }
+   },
+   {
+    "type": "C",
+    "q": "정규화를 하면 왜 조인 성능이 떨어질 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9249
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9503
+    }
+   },
+   {
+    "type": "C",
+    "q": "삽입·삭제·갱신 이상현상은 각각 어떤 문제야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9122
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9122
+    }
+   },
+   {
+    "type": "C",
+    "q": "트랜잭션 격리 수준이 높아지면 어떤 장단점이 생겨?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9204
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9122
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 자동 커밋 기본값이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9112
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8885
+    }
+   },
+   {
+    "type": "C",
+    "q": "DDL, DML, DCL, TCL에는 각각 어떤 명령이 들어가?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 9145
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8674
+    }
+   },
+   {
+    "type": "C",
+    "q": "SELECT 문은 실제로 어떤 순서로 실행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9397
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9397
+    }
+   },
+   {
+    "type": "C",
+    "q": "계층형 질의에서 부모 방향으로 거슬러 올라가려면 PRIOR를 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9411
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9394
+    }
+   },
+   {
+    "type": "C",
+    "q": "LAST_VALUE가 마지막 값이 아니라 현재 행 값만 주는 이유는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9107
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9107
+    }
+   },
+   {
+    "type": "C",
+    "q": "집계함수는 NULL을 어떻게 다루고, COUNT(*)는 어때?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9150
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9114
+    }
+   },
+   {
+    "type": "C",
+    "q": "후보키와 기본키는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9340
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9253
+    }
+   },
+   {
+    "type": "C",
+    "q": "M:N 관계는 테이블로 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9420
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9420
+    }
+   },
+   {
+    "type": "C",
+    "q": "논리적 독립성과 물리적 독립성은 뭐가 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8949
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8949
+    }
+   },
+   {
+    "type": "C",
+    "q": "인위적으로 만든 식별자를 쓰면 어떤 장단점이 있어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9160
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9160
+    }
+   },
+   {
+    "type": "C",
+    "q": "GROUP BY 전에 WHERE로 먼저 거르면 왜 유리해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9350
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9350
+    }
+   },
+   {
+    "type": "C",
+    "q": "LIKE에서 %나 _ 문자 자체를 찾으려면 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9158
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9158
+    }
+   },
+   {
+    "type": "C",
+    "q": "Oracle과 SQL Server는 현재 날짜 함수 이름이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8558
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8558
+    }
+   },
+   {
+    "type": "C",
+    "q": "서브쿼리는 돌려주는 값의 모양에 따라 어떤 종류로 나뉘어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9361
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9406
+    }
+   },
+   {
+    "type": "C",
+    "q": "두 SELECT 결과를 집합 연산자로 합치려면 어떤 조건이 맞아야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9397
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9397
+    }
+   },
+   {
+    "type": "E",
+    "q": "DIKW 피라미드에서 각 단계는 무엇이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9366
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9335
+    }
+   },
+   {
+    "type": "E",
+    "q": "빅데이터의 3V는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9283
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9290
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 3법은 어떤 법들이야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8911
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8911
+    }
+   },
+   {
+    "type": "E",
+    "q": "Crisp-DM 분석 방법론의 단계는 어떻게 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    }
+   },
+   {
+    "type": "E",
+    "q": "K-means 군집화는 어떤 과정으로 진행돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9277
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9277
+    }
+   },
+   {
+    "type": "E",
+    "q": "VIF가 몇 이상이면 다중공선성이 있다고 봐?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8878
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8878
+    }
+   },
+   {
+    "type": "E",
+    "q": "연관분석에서 지지도, 신뢰도, 향상도는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 7818
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 7498
+    }
+   },
+   {
+    "type": "E",
+    "q": "홀드아웃과 K-fold 교차검증은 어떻게 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8564
+    }
+   },
+   {
+    "type": "P",
+    "q": "데이터를 처음 훑어볼 때 강조하는 네 가지 관점이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9342
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9342
+    }
+   },
+   {
+    "type": "P",
+    "q": "이름은 가리고 나이는 구간으로 바꾸는 식의 개인정보 처리 방법에는 뭐가 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8562
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8940
+    }
+   },
+   {
+    "type": "P",
+    "q": "비어 있는 값을 비슷한 성향의 다른 응답으로 채우는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8928
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8928
+    }
+   },
+   {
+    "type": "P",
+    "q": "모집단을 층으로 나눈 뒤 같은 비율로 뽑는 방식은 뭐라고 불러?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8809
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8752
+    }
+   },
+   {
+    "type": "P",
+    "q": "표본이 서른 개도 안 될 때 평균을 검정하려면 어떤 분포를 써?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9113
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9113
+    }
+   },
+   {
+    "type": "P",
+    "q": "서로 다른 두 집단의 평균을 비교하는 t검정은 뭐라고 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9113
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9113
+    }
+   },
+   {
+    "type": "P",
+    "q": "검정 결과의 유의확률이 기준치보다 작으면 가설을 어떻게 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9257
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8878
+    }
+   },
+   {
+    "type": "P",
+    "q": "독립변수들끼리 너무 비슷할 때 생기는 문제와 해결법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8878
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8878
+    }
+   },
+   {
+    "type": "P",
+    "q": "변수를 하나씩 빼 가면서 최적의 회귀식을 찾는 방법은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8995
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8995
+    }
+   },
+   {
+    "type": "P",
+    "q": "시계열에서 평균을 일정하게 맞추려고 이전 값을 빼는 건 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9070
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9070
+    }
+   },
+   {
+    "type": "P",
+    "q": "복원추출한 여러 데이터셋으로 모델을 따로 학습시킨 뒤 투표로 합치는 앙상블은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8750
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8564
+    }
+   },
+   {
+    "type": "P",
+    "q": "층이 깊어지면 학습이 안 되는 현상은 뭐고 어떤 함수로 해결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    }
+   },
+   {
+    "type": "P",
+    "q": "정밀도와 재현율을 하나로 합친 지표는 어떻게 계산해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 7329
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 7329
+    }
+   },
+   {
+    "type": "P",
+    "q": "군집 사이 거리를 가장 가까운 두 점으로 재는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8752
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8752
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 레이크는 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9283
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9283
+    }
+   },
+   {
+    "type": "C",
+    "q": "빅데이터 시대에 분석 방식이 예전과 어떻게 달라졌어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    }
+   },
+   {
+    "type": "C",
+    "q": "개인정보, 가명정보, 익명정보는 어떻게 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8911
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9143
+    }
+   },
+   {
+    "type": "C",
+    "q": "하향식 접근과 상향식 접근은 언제 쓰고 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9335
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9335
+    }
+   },
+   {
+    "type": "C",
+    "q": "폭포수 모델과 나선형 모델은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9302
+    }
+   },
+   {
+    "type": "C",
+    "q": "IT 프로젝트와 데이터 분석 프로젝트의 우선순위는 각각 어떤 기준으로 정해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9342
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 조직 구조는 어떤 유형이 있고 각각 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9410
+    }
+   },
+   {
+    "type": "C",
+    "q": "분석 수준 진단 결과는 어떤 유형으로 나뉘고 각각 특징이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9319
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9319
+    }
+   },
+   {
+    "type": "C",
+    "q": "공분산이 0이면 두 변수가 독립이라고 할 수 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9257
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9257
+    }
+   },
+   {
+    "type": "C",
+    "q": "집락 추출과 층화 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8752
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9013
+    }
+   },
+   {
+    "type": "C",
+    "q": "피어슨 상관분석과 스피어만 상관분석은 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 7760
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9376
+    }
+   },
+   {
+    "type": "C",
+    "q": "릿지 회귀와 라쏘 회귀는 규제 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8868
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9227
+    }
+   },
+   {
+    "type": "C",
+    "q": "AR 모형과 MA 모형은 어떤 함수를 보고 구분해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9227
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9227
+    }
+   },
+   {
+    "type": "C",
+    "q": "의사결정나무에서 알고리즘별로 노드를 나누는 기준은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8938
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8915
+    }
+   },
+   {
+    "type": "C",
+    "q": "부스팅은 배깅과 달리 왜 병렬처리가 안 돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8564
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8915
+    }
+   },
+   {
+    "type": "C",
+    "q": "단층 퍼셉트론은 어떤 한계가 있어서 다층 퍼셉트론이 나왔어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8542
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    }
+   },
+   {
+    "type": "C",
+    "q": "K-means와 DBSCAN은 군집 수를 정하는 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9062
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9062
+    }
+   },
+   {
+    "type": "C",
+    "q": "AIC와 BIC는 뭐가 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8868
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8868
+    }
+   },
+   {
+    "type": "E",
+    "q": "k-익명성은 어떤 공격으로부터 보호해 줘?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9183
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9183
+    }
+   },
+   {
+    "type": "E",
+    "q": "과대표집 방법으로는 어떤 것들이 있어?",
+    "hybrid": {
+     "first": 11,
+     "covered": false,
+     "chars": 9044
+    },
+    "vector": {
+     "first": 18,
+     "covered": false,
+     "chars": 8431
+    }
+   },
+   {
+    "type": "E",
+    "q": "HDFS는 어떤 노드들로 구성돼?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9165
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9242
+    }
+   },
+   {
+    "type": "E",
+    "q": "Adam 옵티마이저는 무엇을 결합한 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8898
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9095
+    }
+   },
+   {
+    "type": "E",
+    "q": "결측값의 MCAR, MAR, MNAR는 각각 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8832
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8356
+    }
+   },
+   {
+    "type": "E",
+    "q": "BERT와 GPT는 구조가 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8970
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9049
+    }
+   },
+   {
+    "type": "E",
+    "q": "하이퍼파라미터 튜닝에서 Grid Search와 Random Search는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9195
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9173
+    }
+   },
+   {
+    "type": "E",
+    "q": "데이터 품질 기준 일곱 가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9189
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9263
+    }
+   },
+   {
+    "type": "P",
+    "q": "개인정보에 노이즈를 섞어서 개인을 침해하지 않고 패턴만 찾는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8184
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8502
+    }
+   },
+   {
+    "type": "P",
+    "q": "민감한 정보의 종류가 충분히 다양해야 한다는 프라이버시 보호 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9072
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9110
+    }
+   },
+   {
+    "type": "P",
+    "q": "서버에 저장장치를 물리적으로 직접 연결하는 방식은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9242
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9242
+    }
+   },
+   {
+    "type": "P",
+    "q": "구조가 가장 단순하고 속도가 빠른 NoSQL 유형은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9334
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9296
+    }
+   },
+   {
+    "type": "P",
+    "q": "차원이 높아질수록 알고리즘 성능이 나빠지는 현상은 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8860
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 9178
+    }
+   },
+   {
+    "type": "P",
+    "q": "범주마다 컬럼을 하나씩 만들고 해당하는 곳만 1로 표시하는 인코딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    }
+   },
+   {
+    "type": "P",
+    "q": "많은 쪽 데이터를 일부만 골라 클래스 비율을 맞추는 방법은?",
+    "hybrid": {
+     "first": 6,
+     "covered": false,
+     "chars": 8259
+    },
+    "vector": {
+     "first": 11,
+     "covered": false,
+     "chars": 8314
+    }
+   },
+   {
+    "type": "P",
+    "q": "문장을 의미 있는 단위로 쪼개는 전처리는 뭐라고 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8549
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8587
+    }
+   },
+   {
+    "type": "P",
+    "q": "단어에서 접사를 잘라 기본 형태를 찾는 작업은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8302
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8398
+    }
+   },
+   {
+    "type": "P",
+    "q": "신경망에서 일부 노드를 꺼 두고 학습해서 과적합을 막는 방법은?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9240
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9240
+    }
+   },
+   {
+    "type": "P",
+    "q": "RNN에서 과거 정보가 뒤로 전달되지 않는 문제와 그 해결 모델은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8829
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9047
+    }
+   },
+   {
+    "type": "P",
+    "q": "가운데 단어를 보고 주변 단어를 맞히도록 학습하는 임베딩은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8208
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8622
+    }
+   },
+   {
+    "type": "P",
+    "q": "경사하강법에서 학습률이 너무 크면 어떤 문제가 생겨?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9052
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9274
+    }
+   },
+   {
+    "type": "P",
+    "q": "검증 오차가 오르기 시작하면 학습을 멈추는 방법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8977
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9274
+    }
+   },
+   {
+    "type": "C",
+    "q": "하둡은 어떤 구성 요소로 이루어져 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9309
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9309
+    }
+   },
+   {
+    "type": "C",
+    "q": "GFS와 HDFS는 어떤 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9242
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9242
+    }
+   },
+   {
+    "type": "C",
+    "q": "관계형 DB와 NoSQL DB는 무엇이 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9334
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9296
+    }
+   },
+   {
+    "type": "C",
+    "q": "NAS와 SAN은 서버와 저장소를 어떻게 연결해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9302
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9098
+    }
+   },
+   {
+    "type": "C",
+    "q": "병렬 DBMS와 분산 DBMS는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9356
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9356
+    }
+   },
+   {
+    "type": "C",
+    "q": "데이터 웨어하우스와 데이터 마트는 무슨 관계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9309
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9309
+    }
+   },
+   {
+    "type": "C",
+    "q": "변수 선택의 필터, 래퍼, 임베디드 방법은 어떻게 달라?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 8755
+    },
+    "vector": {
+     "first": 6,
+     "covered": false,
+     "chars": 9006
+    }
+   },
+   {
+    "type": "C",
+    "q": "PCA와 t-SNE, UMAP은 차원 축소 방식이 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8718
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8846
+    }
+   },
+   {
+    "type": "C",
+    "q": "표준화와 정규화(Min-Max)는 어떻게 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8602
+    }
+   },
+   {
+    "type": "C",
+    "q": "레이블 인코딩에는 어떤 문제가 있어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8802
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8802
+    }
+   },
+   {
+    "type": "C",
+    "q": "CNN은 어떤 층들로 구성되고 각 층은 무슨 역할을 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9174
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 9012
+    }
+   },
+   {
+    "type": "C",
+    "q": "오토인코더는 어디에 활용돼?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8916
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8916
+    }
+   },
+   {
+    "type": "C",
+    "q": "Seq2Seq의 단점을 트랜스포머는 어떻게 개선했어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8793
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9090
+    }
+   },
+   {
+    "type": "C",
+    "q": "BOW, TF-IDF, LSA는 단어를 어떻게 표현해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8465
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8543
+    }
+   },
+   {
+    "type": "C",
+    "q": "과대적합을 막는 방법을 관점별로 정리하면?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9061
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 9104
+    }
+   },
+   {
+    "type": "C",
+    "q": "인포그래픽은 일반적인 분석 시각화와 뭐가 달라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8919
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8342
+    }
+   },
+   {
+    "type": "C",
+    "q": "공간 시각화에는 어떤 차트들이 있어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8274
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8321
+    }
+   },
+   {
+    "type": "C",
+    "q": "층화 추출과 집락 추출은 군집 내·군집 간 특징이 어떻게 달라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8680
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8649
+    }
+   }
+  ]
+ }
+}

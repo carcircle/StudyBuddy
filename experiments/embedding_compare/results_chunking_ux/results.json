@@ -1,0 +1,2427 @@
+{
+ "500/60": {
+  "hybrid": {
+   "n": 33,
+   "hit@1": 25,
+   "hit@4": 33,
+   "mrr": 0.869,
+   "covered@4": 33,
+   "avg_chars": 1496
+  },
+  "vector": {
+   "n": 33,
+   "hit@1": 25,
+   "hit@4": 33,
+   "mrr": 0.866,
+   "covered@4": 33,
+   "avg_chars": 1525
+  },
+  "chunks": {
+   "ux": 50
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "Crazy 8s는 어떻게 진행해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1580
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1591
+    }
+   },
+   {
+    "type": "E",
+    "q": "경로 A Figma 프로토타입 구현은 몇 단계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1617
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1467
+    }
+   },
+   {
+    "type": "E",
+    "q": "로파이 와이어프레임 6원칙이 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1553
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1553
+    }
+   },
+   {
+    "type": "E",
+    "q": "빈상태 화면은 어떻게 설계해야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1463
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1482
+    }
+   },
+   {
+    "type": "E",
+    "q": "CSS clamp()는 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1584
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1809
+    }
+   },
+   {
+    "type": "E",
+    "q": "prefers-reduced-motion은 왜 넣어야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1476
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1476
+    }
+   },
+   {
+    "type": "E",
+    "q": "벤토그리드는 CSS Grid로 어떻게 만들어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1615
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1615
+    }
+   },
+   {
+    "type": "E",
+    "q": "Spline은 어떤 도구야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1447
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1334
+    }
+   },
+   {
+    "type": "P",
+    "q": "화면 하나를 여러 모습으로 설계해야 하는 이유가 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1652
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1603
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입을 만들기 전에 가장 먼저 정해야 하는 건?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1518
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1518
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입 사용자 테스트는 몇 명에게 몇 개 과업으로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1456
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1456
+    }
+   },
+   {
+    "type": "P",
+    "q": "생각을 소리 내어 말하게 하는 테스트 방식은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1344
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1422
+    }
+   },
+   {
+    "type": "P",
+    "q": "모바일에서 눌리는 영역은 최소 얼마나 커야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1630
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1630
+    }
+   },
+   {
+    "type": "P",
+    "q": "수강신청 이탈을 단계별로 쪼개서 보는 분석 기법은?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 1704
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 1704
+    }
+   },
+   {
+    "type": "P",
+    "q": "노인 사용자를 위한 키오스크 문구는 어떻게 바꿔?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1826
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1719
+    }
+   },
+   {
+    "type": "P",
+    "q": "웹페이지 제작에서 유행하는 효과는 몇 번째 단계에서 고르는 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1187
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1256
+    }
+   },
+   {
+    "type": "P",
+    "q": "3D 요소가 무거울 때 로딩 중에 어떻게 대비해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1260
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1250
+    }
+   },
+   {
+    "type": "P",
+    "q": "작은 버튼 반응은 몇 초 안에 끝나야 자연스러워?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1537
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1581
+    }
+   },
+   {
+    "type": "P",
+    "q": "내비 앱 출근 시나리오에서 성공 기준은 어떻게 잡았어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1681
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1681
+    }
+   },
+   {
+    "type": "C",
+    "q": "유저플로우는 어떤 기호들로 그려?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 1756
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 1756
+    }
+   },
+   {
+    "type": "C",
+    "q": "화면을 그리기 전에 설계는 어떤 순서로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1343
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1669
+    }
+   },
+   {
+    "type": "C",
+    "q": "구현 경로 A, B, C는 각각 언제 골라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1558
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1737
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI 생성 도구로 화면을 만들 때는 어떤 순서로 작업해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1512
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1609
+    }
+   },
+   {
+    "type": "C",
+    "q": "프로토타입을 구현할 때 흔히 하는 실수는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1371
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1499
+    }
+   },
+   {
+    "type": "C",
+    "q": "게릴라 사용성 테스트 결과는 어떻게 정리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1456
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1258
+    }
+   },
+   {
+    "type": "C",
+    "q": "기말과제 제출물에는 뭐가 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1176
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1273
+    }
+   },
+   {
+    "type": "C",
+    "q": "올해 비주얼 웹 트렌드 8가지는 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 1387
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 1387
+    }
+   },
+   {
+    "type": "C",
+    "q": "트렌드를 적용하기 전에 어떤 질문을 던져야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1380
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1266
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI로 웹페이지를 만들 때 사람이 맡는 일은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1607
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1500
+    }
+   },
+   {
+    "type": "C",
+    "q": "완성 후 점검할 때 대비는 얼마 이상이어야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1272
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1273
+    }
+   },
+   {
+    "type": "C",
+    "q": "큰 글자를 쓰는 트렌드에서 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1326
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1629
+    }
+   },
+   {
+    "type": "C",
+    "q": "스크롤 스토리텔링을 쓸 때 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1474
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1764
+    }
+   },
+   {
+    "type": "C",
+    "q": "페르소나 기반 시나리오는 어떻게 구성해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 1643
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 1570
+    }
+   }
+  ]
+ },
+ "800/100": {
+  "hybrid": {
+   "n": 33,
+   "hit@1": 25,
+   "hit@4": 33,
+   "mrr": 0.874,
+   "covered@4": 33,
+   "avg_chars": 2668
+  },
+  "vector": {
+   "n": 33,
+   "hit@1": 25,
+   "hit@4": 33,
+   "mrr": 0.869,
+   "covered@4": 33,
+   "avg_chars": 2683
+  },
+  "chunks": {
+   "ux": 27
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "Crazy 8s는 어떻게 진행해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2521
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2795
+    }
+   },
+   {
+    "type": "E",
+    "q": "경로 A Figma 프로토타입 구현은 몇 단계야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2695
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2695
+    }
+   },
+   {
+    "type": "E",
+    "q": "로파이 와이어프레임 6원칙이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2732
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2732
+    }
+   },
+   {
+    "type": "E",
+    "q": "빈상태 화면은 어떻게 설계해야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2876
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2912
+    }
+   },
+   {
+    "type": "E",
+    "q": "CSS clamp()는 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2495
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2495
+    }
+   },
+   {
+    "type": "E",
+    "q": "prefers-reduced-motion은 왜 넣어야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2467
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2682
+    }
+   },
+   {
+    "type": "E",
+    "q": "벤토그리드는 CSS Grid로 어떻게 만들어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2594
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2594
+    }
+   },
+   {
+    "type": "E",
+    "q": "Spline은 어떤 도구야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2424
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2478
+    }
+   },
+   {
+    "type": "P",
+    "q": "화면 하나를 여러 모습으로 설계해야 하는 이유가 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2734
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2734
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입을 만들기 전에 가장 먼저 정해야 하는 건?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2715
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2715
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입 사용자 테스트는 몇 명에게 몇 개 과업으로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2778
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2802
+    }
+   },
+   {
+    "type": "P",
+    "q": "생각을 소리 내어 말하게 하는 테스트 방식은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2628
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2715
+    }
+   },
+   {
+    "type": "P",
+    "q": "모바일에서 눌리는 영역은 최소 얼마나 커야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2671
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2671
+    }
+   },
+   {
+    "type": "P",
+    "q": "수강신청 이탈을 단계별로 쪼개서 보는 분석 기법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3063
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2823
+    }
+   },
+   {
+    "type": "P",
+    "q": "노인 사용자를 위한 키오스크 문구는 어떻게 바꿔?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2710
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3053
+    }
+   },
+   {
+    "type": "P",
+    "q": "웹페이지 제작에서 유행하는 효과는 몇 번째 단계에서 고르는 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2607
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2635
+    }
+   },
+   {
+    "type": "P",
+    "q": "3D 요소가 무거울 때 로딩 중에 어떻게 대비해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2594
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2640
+    }
+   },
+   {
+    "type": "P",
+    "q": "작은 버튼 반응은 몇 초 안에 끝나야 자연스러워?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2476
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 2369
+    }
+   },
+   {
+    "type": "P",
+    "q": "내비 앱 출근 시나리오에서 성공 기준은 어떻게 잡았어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2609
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2609
+    }
+   },
+   {
+    "type": "C",
+    "q": "유저플로우는 어떤 기호들로 그려?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 2608
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 2608
+    }
+   },
+   {
+    "type": "C",
+    "q": "화면을 그리기 전에 설계는 어떤 순서로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2770
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2817
+    }
+   },
+   {
+    "type": "C",
+    "q": "구현 경로 A, B, C는 각각 언제 골라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2691
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2395
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI 생성 도구로 화면을 만들 때는 어떤 순서로 작업해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2622
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 2725
+    }
+   },
+   {
+    "type": "C",
+    "q": "프로토타입을 구현할 때 흔히 하는 실수는 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 2833
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2746
+    }
+   },
+   {
+    "type": "C",
+    "q": "게릴라 사용성 테스트 결과는 어떻게 정리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3087
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3073
+    }
+   },
+   {
+    "type": "C",
+    "q": "기말과제 제출물에는 뭐가 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2214
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2251
+    }
+   },
+   {
+    "type": "C",
+    "q": "올해 비주얼 웹 트렌드 8가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2774
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2803
+    }
+   },
+   {
+    "type": "C",
+    "q": "트렌드를 적용하기 전에 어떤 질문을 던져야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2774
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2774
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI로 웹페이지를 만들 때 사람이 맡는 일은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2518
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2370
+    }
+   },
+   {
+    "type": "C",
+    "q": "완성 후 점검할 때 대비는 얼마 이상이어야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2430
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2430
+    }
+   },
+   {
+    "type": "C",
+    "q": "큰 글자를 쓰는 트렌드에서 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2735
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2735
+    }
+   },
+   {
+    "type": "C",
+    "q": "스크롤 스토리텔링을 쓸 때 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2674
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2733
+    }
+   },
+   {
+    "type": "C",
+    "q": "페르소나 기반 시나리오는 어떻게 구성해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 2926
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 2946
+    }
+   }
+  ]
+ },
+ "1200/150": {
+  "hybrid": {
+   "n": 33,
+   "hit@1": 26,
+   "hit@4": 33,
+   "mrr": 0.894,
+   "covered@4": 33,
+   "avg_chars": 4226
+  },
+  "vector": {
+   "n": 33,
+   "hit@1": 23,
+   "hit@4": 33,
+   "mrr": 0.823,
+   "covered@4": 33,
+   "avg_chars": 4258
+  },
+  "chunks": {
+   "ux": 17
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "Crazy 8s는 어떻게 진행해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4486
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4496
+    }
+   },
+   {
+    "type": "E",
+    "q": "경로 A Figma 프로토타입 구현은 몇 단계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4184
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4348
+    }
+   },
+   {
+    "type": "E",
+    "q": "로파이 와이어프레임 6원칙이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4474
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4413
+    }
+   },
+   {
+    "type": "E",
+    "q": "빈상태 화면은 어떻게 설계해야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4359
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4359
+    }
+   },
+   {
+    "type": "E",
+    "q": "CSS clamp()는 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4520
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4520
+    }
+   },
+   {
+    "type": "E",
+    "q": "prefers-reduced-motion은 왜 넣어야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4518
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4518
+    }
+   },
+   {
+    "type": "E",
+    "q": "벤토그리드는 CSS Grid로 어떻게 만들어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4357
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4497
+    }
+   },
+   {
+    "type": "E",
+    "q": "Spline은 어떤 도구야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4663
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 4555
+    }
+   },
+   {
+    "type": "P",
+    "q": "화면 하나를 여러 모습으로 설계해야 하는 이유가 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4142
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4241
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입을 만들기 전에 가장 먼저 정해야 하는 건?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4098
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 4098
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입 사용자 테스트는 몇 명에게 몇 개 과업으로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4098
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4098
+    }
+   },
+   {
+    "type": "P",
+    "q": "생각을 소리 내어 말하게 하는 테스트 방식은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4230
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4316
+    }
+   },
+   {
+    "type": "P",
+    "q": "모바일에서 눌리는 영역은 최소 얼마나 커야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4304
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4189
+    }
+   },
+   {
+    "type": "P",
+    "q": "수강신청 이탈을 단계별로 쪼개서 보는 분석 기법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3447
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3609
+    }
+   },
+   {
+    "type": "P",
+    "q": "노인 사용자를 위한 키오스크 문구는 어떻게 바꿔?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3752
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3752
+    }
+   },
+   {
+    "type": "P",
+    "q": "웹페이지 제작에서 유행하는 효과는 몇 번째 단계에서 고르는 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4271
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4575
+    }
+   },
+   {
+    "type": "P",
+    "q": "3D 요소가 무거울 때 로딩 중에 어떻게 대비해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4707
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4498
+    }
+   },
+   {
+    "type": "P",
+    "q": "작은 버튼 반응은 몇 초 안에 끝나야 자연스러워?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4381
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4320
+    }
+   },
+   {
+    "type": "P",
+    "q": "내비 앱 출근 시나리오에서 성공 기준은 어떻게 잡았어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3848
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4098
+    }
+   },
+   {
+    "type": "C",
+    "q": "유저플로우는 어떤 기호들로 그려?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4114
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4114
+    }
+   },
+   {
+    "type": "C",
+    "q": "화면을 그리기 전에 설계는 어떤 순서로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4170
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 4109
+    }
+   },
+   {
+    "type": "C",
+    "q": "구현 경로 A, B, C는 각각 언제 골라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4152
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4370
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI 생성 도구로 화면을 만들 때는 어떤 순서로 작업해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4582
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4582
+    }
+   },
+   {
+    "type": "C",
+    "q": "프로토타입을 구현할 때 흔히 하는 실수는 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4316
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4348
+    }
+   },
+   {
+    "type": "C",
+    "q": "게릴라 사용성 테스트 결과는 어떻게 정리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3724
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3724
+    }
+   },
+   {
+    "type": "C",
+    "q": "기말과제 제출물에는 뭐가 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3921
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 3921
+    }
+   },
+   {
+    "type": "C",
+    "q": "올해 비주얼 웹 트렌드 8가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4355
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4356
+    }
+   },
+   {
+    "type": "C",
+    "q": "트렌드를 적용하기 전에 어떤 질문을 던져야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4356
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4356
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI로 웹페이지를 만들 때 사람이 맡는 일은 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4565
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4454
+    }
+   },
+   {
+    "type": "C",
+    "q": "완성 후 점검할 때 대비는 얼마 이상이어야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4174
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 4174
+    }
+   },
+   {
+    "type": "C",
+    "q": "큰 글자를 쓰는 트렌드에서 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4355
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4355
+    }
+   },
+   {
+    "type": "C",
+    "q": "스크롤 스토리텔링을 쓸 때 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4076
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4076
+    }
+   },
+   {
+    "type": "C",
+    "q": "페르소나 기반 시나리오는 어떻게 구성해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 3780
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4084
+    }
+   }
+  ]
+ },
+ "1600/200": {
+  "hybrid": {
+   "n": 33,
+   "hit@1": 25,
+   "hit@4": 33,
+   "mrr": 0.874,
+   "covered@4": 33,
+   "avg_chars": 5511
+  },
+  "vector": {
+   "n": 33,
+   "hit@1": 23,
+   "hit@4": 33,
+   "mrr": 0.833,
+   "covered@4": 33,
+   "avg_chars": 5501
+  },
+  "chunks": {
+   "ux": 13
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "Crazy 8s는 어떻게 진행해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4532
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5616
+    }
+   },
+   {
+    "type": "E",
+    "q": "경로 A Figma 프로토타입 구현은 몇 단계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5486
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5486
+    }
+   },
+   {
+    "type": "E",
+    "q": "로파이 와이어프레임 6원칙이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5641
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5641
+    }
+   },
+   {
+    "type": "E",
+    "q": "빈상태 화면은 어떻게 설계해야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5587
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5587
+    }
+   },
+   {
+    "type": "E",
+    "q": "CSS clamp()는 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4899
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4921
+    }
+   },
+   {
+    "type": "E",
+    "q": "prefers-reduced-motion은 왜 넣어야 해?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 4921
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 5937
+    }
+   },
+   {
+    "type": "E",
+    "q": "벤토그리드는 CSS Grid로 어떻게 만들어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4839
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4839
+    }
+   },
+   {
+    "type": "E",
+    "q": "Spline은 어떤 도구야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5715
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 6005
+    }
+   },
+   {
+    "type": "P",
+    "q": "화면 하나를 여러 모습으로 설계해야 하는 이유가 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5529
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5587
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입을 만들기 전에 가장 먼저 정해야 하는 건?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5600
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5443
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입 사용자 테스트는 몇 명에게 몇 개 과업으로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5669
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5669
+    }
+   },
+   {
+    "type": "P",
+    "q": "생각을 소리 내어 말하게 하는 테스트 방식은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5428
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5428
+    }
+   },
+   {
+    "type": "P",
+    "q": "모바일에서 눌리는 영역은 최소 얼마나 커야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5891
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5812
+    }
+   },
+   {
+    "type": "P",
+    "q": "수강신청 이탈을 단계별로 쪼개서 보는 분석 기법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5892
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5892
+    }
+   },
+   {
+    "type": "P",
+    "q": "노인 사용자를 위한 키오스크 문구는 어떻게 바꿔?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5962
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5824
+    }
+   },
+   {
+    "type": "P",
+    "q": "웹페이지 제작에서 유행하는 효과는 몇 번째 단계에서 고르는 거야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5870
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4832
+    }
+   },
+   {
+    "type": "P",
+    "q": "3D 요소가 무거울 때 로딩 중에 어떻게 대비해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4832
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4832
+    }
+   },
+   {
+    "type": "P",
+    "q": "작은 버튼 반응은 몇 초 안에 끝나야 자연스러워?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5876
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5876
+    }
+   },
+   {
+    "type": "P",
+    "q": "내비 앱 출근 시나리오에서 성공 기준은 어떻게 잡았어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5669
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5600
+    }
+   },
+   {
+    "type": "C",
+    "q": "유저플로우는 어떤 기호들로 그려?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5428
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5428
+    }
+   },
+   {
+    "type": "C",
+    "q": "화면을 그리기 전에 설계는 어떤 순서로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5584
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5372
+    }
+   },
+   {
+    "type": "C",
+    "q": "구현 경로 A, B, C는 각각 언제 골라?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5654
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5666
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI 생성 도구로 화면을 만들 때는 어떤 순서로 작업해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5638
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4600
+    }
+   },
+   {
+    "type": "C",
+    "q": "프로토타입을 구현할 때 흔히 하는 실수는 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5486
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5486
+    }
+   },
+   {
+    "type": "C",
+    "q": "게릴라 사용성 테스트 결과는 어떻게 정리해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5892
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5892
+    }
+   },
+   {
+    "type": "C",
+    "q": "기말과제 제출물에는 뭐가 들어가?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5669
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5669
+    }
+   },
+   {
+    "type": "C",
+    "q": "올해 비주얼 웹 트렌드 8가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5870
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5870
+    }
+   },
+   {
+    "type": "C",
+    "q": "트렌드를 적용하기 전에 어떤 질문을 던져야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5870
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5870
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI로 웹페이지를 만들 때 사람이 맡는 일은 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 4885
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 4885
+    }
+   },
+   {
+    "type": "C",
+    "q": "완성 후 점검할 때 대비는 얼마 이상이어야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 4782
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 4782
+    }
+   },
+   {
+    "type": "C",
+    "q": "큰 글자를 쓰는 트렌드에서 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5937
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5858
+    }
+   },
+   {
+    "type": "C",
+    "q": "스크롤 스토리텔링을 쓸 때 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 5858
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 5858
+    }
+   },
+   {
+    "type": "C",
+    "q": "페르소나 기반 시나리오는 어떻게 구성해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 5500
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 5500
+    }
+   }
+  ]
+ },
+ "2400/300": {
+  "hybrid": {
+   "n": 33,
+   "hit@1": 19,
+   "hit@4": 32,
+   "mrr": 0.756,
+   "covered@4": 32,
+   "avg_chars": 8790
+  },
+  "vector": {
+   "n": 33,
+   "hit@1": 16,
+   "hit@4": 31,
+   "mrr": 0.687,
+   "covered@4": 31,
+   "avg_chars": 8774
+  },
+  "chunks": {
+   "ux": 8
+  },
+  "rows": [
+   {
+    "type": "E",
+    "q": "Crazy 8s는 어떻게 진행해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    }
+   },
+   {
+    "type": "E",
+    "q": "경로 A Figma 프로토타입 구현은 몇 단계야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "E",
+    "q": "로파이 와이어프레임 6원칙이 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    }
+   },
+   {
+    "type": "E",
+    "q": "빈상태 화면은 어떻게 설계해야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8861
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "E",
+    "q": "CSS clamp()는 어떻게 써?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8521
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8299
+    }
+   },
+   {
+    "type": "E",
+    "q": "prefers-reduced-motion은 왜 넣어야 해?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 8534
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8534
+    }
+   },
+   {
+    "type": "E",
+    "q": "벤토그리드는 CSS Grid로 어떻게 만들어?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8504
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8504
+    }
+   },
+   {
+    "type": "E",
+    "q": "Spline은 어떤 도구야?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 8915
+    },
+    "vector": {
+     "first": 5,
+     "covered": false,
+     "chars": 8422
+    }
+   },
+   {
+    "type": "P",
+    "q": "화면 하나를 여러 모습으로 설계해야 하는 이유가 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8960
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입을 만들기 전에 가장 먼저 정해야 하는 건?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8855
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "P",
+    "q": "프로토타입 사용자 테스트는 몇 명에게 몇 개 과업으로 해?",
+    "hybrid": {
+     "first": 4,
+     "covered": true,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 8786
+    }
+   },
+   {
+    "type": "P",
+    "q": "생각을 소리 내어 말하게 하는 테스트 방식은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8855
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8855
+    }
+   },
+   {
+    "type": "P",
+    "q": "모바일에서 눌리는 영역은 최소 얼마나 커야 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8943
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8943
+    }
+   },
+   {
+    "type": "P",
+    "q": "수강신청 이탈을 단계별로 쪼개서 보는 분석 기법은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8951
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8951
+    }
+   },
+   {
+    "type": "P",
+    "q": "노인 사용자를 위한 키오스크 문구는 어떻게 바꿔?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9195
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8973
+    }
+   },
+   {
+    "type": "P",
+    "q": "웹페이지 제작에서 유행하는 효과는 몇 번째 단계에서 고르는 거야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8693
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8693
+    }
+   },
+   {
+    "type": "P",
+    "q": "3D 요소가 무거울 때 로딩 중에 어떻게 대비해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8521
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8521
+    }
+   },
+   {
+    "type": "P",
+    "q": "작은 버튼 반응은 몇 초 안에 끝나야 자연스러워?",
+    "hybrid": {
+     "first": 3,
+     "covered": true,
+     "chars": 8444
+    },
+    "vector": {
+     "first": 4,
+     "covered": true,
+     "chars": 8444
+    }
+   },
+   {
+    "type": "P",
+    "q": "내비 앱 출근 시나리오에서 성공 기준은 어떻게 잡았어?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9096
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 9096
+    }
+   },
+   {
+    "type": "C",
+    "q": "유저플로우는 어떤 기호들로 그려?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    }
+   },
+   {
+    "type": "C",
+    "q": "화면을 그리기 전에 설계는 어떤 순서로 해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 9165
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "C",
+    "q": "구현 경로 A, B, C는 각각 언제 골라?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8874
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8874
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI 생성 도구로 화면을 만들 때는 어떤 순서로 작업해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "C",
+    "q": "프로토타입을 구현할 때 흔히 하는 실수는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8611
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8861
+    }
+   },
+   {
+    "type": "C",
+    "q": "게릴라 사용성 테스트 결과는 어떻게 정리해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8786
+    }
+   },
+   {
+    "type": "C",
+    "q": "기말과제 제출물에는 뭐가 들어가?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 9096
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 9096
+    }
+   },
+   {
+    "type": "C",
+    "q": "올해 비주얼 웹 트렌드 8가지는 뭐야?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8504
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8504
+    }
+   },
+   {
+    "type": "C",
+    "q": "트렌드를 적용하기 전에 어떤 질문을 던져야 해?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8915
+    },
+    "vector": {
+     "first": 2,
+     "covered": true,
+     "chars": 8915
+    }
+   },
+   {
+    "type": "C",
+    "q": "AI로 웹페이지를 만들 때 사람이 맡는 일은 뭐야?",
+    "hybrid": {
+     "first": 2,
+     "covered": true,
+     "chars": 8504
+    },
+    "vector": {
+     "first": 3,
+     "covered": true,
+     "chars": 8504
+    }
+   },
+   {
+    "type": "C",
+    "q": "완성 후 점검할 때 대비는 얼마 이상이어야 해?",
+    "hybrid": {
+     "first": 5,
+     "covered": false,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 7,
+     "covered": false,
+     "chars": 8786
+    }
+   },
+   {
+    "type": "C",
+    "q": "큰 글자를 쓰는 트렌드에서 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8504
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8534
+    }
+   },
+   {
+    "type": "C",
+    "q": "스크롤 스토리텔링을 쓸 때 주의할 점은?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8534
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8945
+    }
+   },
+   {
+    "type": "C",
+    "q": "페르소나 기반 시나리오는 어떻게 구성해?",
+    "hybrid": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    },
+    "vector": {
+     "first": 1,
+     "covered": true,
+     "chars": 8786
+    }
+   }
+  ]
+ }
+}

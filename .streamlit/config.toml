@@ -1,0 +1,13 @@
+# 화면 설정만 담는다. 비밀값(API 키)은 여기 쓰지 않고 .env 에 둔다.
+[theme]
+base = "light"
+primaryColor = "#C96442"
+backgroundColor = "#FAF9F5"
+secondaryBackgroundColor = "#F0EEE6"
+textColor = "#1F1E1D"
+
+[client]
+toolbarMode = "minimal"   # 'Deploy' 버튼 등 개발용 메뉴를 숨긴다
+
+[browser]
+gatherUsageStats = false
