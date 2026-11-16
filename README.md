@@ -11,7 +11,8 @@ PDF 학습자료 기반 개인 맞춤형 자격증 학습 도우미 (캡스톤�
 - 챗봇: Gemini 연동 + 스트리밍 + 대화 이력, 선생님의 자료만 근거로 답변하고 근거(파일명·페이지) 표시, 자료에 없으면 "찾지 못했어요"
 - PDF 파싱·청킹 → 선택한 선생님에게 저장(로컬 임베딩 `Qwen3-Embedding-4B` + Chroma `data/chroma/`)
 - 설계서: `docs/` (기술 결정 / 4번 임베딩·저장 / 8번 퀴즈)
-- 미구현: 퀴즈(9번)
+- **학습 퀴즈**: 자료에서 객관식 문제를 만들고, 정답·출처는 코드가 관리하고 채점도 코드로 해서 같은 답은 항상 같은 결과가 나옴. 자료의 목차에서 뽑은 단원을 골라 출제할 수 있고, 틀린 문제는 다시 풀기·점수 기록 지원
+- 설명 스타일(선생님마다 말투·분량 선택), 대화형 레슨, 대화 내보내기, 키워드+의미 검색 결합 구현
 
 ## 실행 방법 (맥 터미널, 프로젝트 폴더에서)
 ```bash
@@ -45,6 +46,12 @@ studybuddy/rag.py       검색 결과 → LLM 참고 자료/근거 표시용 데
 studybuddy/teachers.py  선생님 만들기/목록/삭제 (선생님 = Chroma 컬렉션 하나)
 studybuddy/sessions.py  대화 세션 저장·복원 (data/chats/)
 studybuddy/materials.py PDF 원본 사본 보관 + 근거 쪽 그림/형광펜
+studybuddy/quiz.py      학습 퀴즈 (문제 생성은 LLM, 정답·출처 관리와 채점은 코드)
+studybuddy/outline.py   자료의 단원(목차) 뽑기 — 단원별 퀴즈의 바탕
+studybuddy/lesson.py    대화형 레슨 (한 번에 한 개념 설명 → 확인 질문)
+studybuddy/style.py     설명 스타일 선택
+studybuddy/keyword.py   키워드(BM25)+의미 검색 결합
+studybuddy/export.py    대화·레슨 마크다운 내보내기
 samples/                연습용 샘플 PDF (직접 만든 짧은 DB 강의노트)
 docs/                   설계·결정 문서
 tests/                  테스트
