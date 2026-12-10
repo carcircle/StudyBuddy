@@ -393,3 +393,11 @@ def test_quiz_answers_survive_leaving_and_returning(qenv):
     # 3) 새 퀴즈를 만들면 저장본이 사라진다
     at.button(key="quiz_new").click().run()
     assert quiz.load_quiz(qenv.dir / "data" / "quizzes", qenv.teacher.id) is None
+
+
+def test_strip_choice_numbers_replaces_numbered_references():
+    from studybuddy.quiz import strip_choice_numbers
+
+    assert strip_choice_numbers("따라서 3번 설명이 자료와 부합합니다.") == "따라서 이 설명이 자료와 부합합니다."
+    assert strip_choice_numbers("②번 보기가 정답입니다") == "이 보기가 정답입니다"
+    assert strip_choice_numbers("제2정규화는 부분 종속 제거, 1번째 항목") == "제2정규화는 부분 종속 제거, 1번째 항목"

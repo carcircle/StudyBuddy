@@ -20,3 +20,8 @@ data/
 발표_스크린샷/
 Claude outputs/
 _to_delete/
+
+# 학번 등 개인정보가 든 제출물 (샘플 PDF만 올림)
+*.pdf
+!samples/*.pdf
+제출물/

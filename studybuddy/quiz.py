@@ -49,6 +49,7 @@ SYSTEM_PROMPT = """너는 자격증(정보처리기사, SQLD 등) 시험 문제�
 - 오답 보기도 자료만으로 틀렸다고 판단할 수 있어야 해. 자료로 맞고 틀림을 가릴 수 없는 보기는 쓰지 마.
 - 문제 문장에 무엇에 대한 질문인지(주제·용어)를 직접 써. '제시된 자료에서', '위 내용에 따르면', '다음 중 설명으로 옳은 것은?'처럼 주제 없이 자료를 가리키기만 하는 문장은 쓰지 마. 문제만 봐도 어떤 개념을 묻는지 알 수 있어야 해.
 - 해설(explanation)은 정답이 왜 맞는지 자료 내용을 근거로 2~3문장으로 써.
+- 해설과 choice_notes 에는 '1번', '③번' 같은 보기 번호를 쓰지 마. 보기 순서가 화면에서 바뀔 수 있으니 보기 내용을 직접 가리켜.
 - choice_notes 는 보기 4개와 같은 순서로, 보기마다 한 문장씩 써. 정답 보기는 왜 맞는지, 오답 보기는 왜 틀렸는지(어떤 내용과 달라서 틀린지)를 자료 기준으로 써. 자료에 없는 사실로 설명하지 마.
 - 한국어로 쓰고, JSON 한 개만 출력해."""
 
@@ -154,14 +155,23 @@ def parse_question(data: dict, passage: Hit) -> Question:
     notes = data.get("choice_notes")
     # 보기별 해설은 덤이라, 개수가 안 맞거나 비면 버리고 문제는 그대로 쓴다(문제 전체를 버리지 않는다)
     if isinstance(notes, list) and len(notes) == CHOICES and all(str(n).strip() for n in notes):
-        choice_notes = tuple(str(n).strip() for n in notes)
+        choice_notes = tuple(strip_choice_numbers(str(n).strip()) for n in notes)
     else:
         choice_notes = ()
     return Question(
-        question=q, choices=choices, answer_index=answer, explanation=str(data.get("explanation", "")).strip(),
+        question=q, choices=choices, answer_index=answer, explanation=strip_choice_numbers(str(data.get("explanation", "")).strip()),
         source=passage.source, page_start=passage.page_start, page_end=passage.page_end, passage=passage.text,
         choice_notes=choice_notes,
     )
+
+
+_CHOICE_NO = re.compile(r"(?<![0-9가-힣])[1-4①-④]\s*번(?:\s*(?P<noun>보기|설명|선택지|항))?(?!째)")
+
+
+def strip_choice_numbers(text: str) -> str:
+    """해설 속 '3번 설명' 같은 보기 번호 표현을 '이 설명'으로 바꾼다.
+    보기를 섞으면 화면의 번호가 모델이 쓴 번호와 달라지므로, 번호 대신 가리키는 말로 바꿔 둔다."""
+    return _CHOICE_NO.sub(lambda m: "이 설명" if m.group("noun") == "설명" else "이 보기", text)
 
 
 def shuffle_choices(q: Question, rng: random.Random | None = None) -> Question:
